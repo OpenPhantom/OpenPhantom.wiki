@@ -21,7 +21,7 @@ Click the Options button to proceed to the next menu.
 
 ## Main Menu General Tab
 
-<img width="480" height="480" alt="generalmain" src="https://github.com/user-attachments/assets/2dddac65-96b2-43aa-9324-35bc02d092f0" />
+<img width="480" alt="generalmain" src="https://github.com/user-attachments/assets/2dddac65-96b2-43aa-9324-35bc02d092f0" />
 
 Click General to access display settings.
 
