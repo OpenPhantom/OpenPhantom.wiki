@@ -9,7 +9,9 @@
 
 You can also follow the visual guide below.
 
-# Main Menu Options
+# Display Settings
+
+## Main Menu Options
 
 <img width="480" height="480" alt="mainoptions" src="https://github.com/user-attachments/assets/30457a42-e97b-411d-91c4-1eac6611a5e9" />
 
@@ -17,7 +19,7 @@ Click the Options button to proceed to the next menu.
 
 <br>
 
-# Main Menu Options General Tab
+## Main Menu General Tab
 
 <img width="480" height="480" alt="generalmain" src="https://github.com/user-attachments/assets/2dddac65-96b2-43aa-9324-35bc02d092f0" />
 
@@ -25,7 +27,7 @@ Click General to access display settings.
 
 <br>
 
-# Game Options
+## Game Options
 
 <img width="480" height="480" alt="gameoptions" src="https://github.com/user-attachments/assets/0ce40d2c-d9ce-4227-a8cf-915118582b53" />
 
@@ -33,7 +35,7 @@ Open the in-game menu and select Options.
 
 <br>
 
-# Game General Settings
+## Game General Settings
 
 <img width="480" height="480" alt="gamegeneral" src="https://github.com/user-attachments/assets/a1793541-ab12-4b78-9236-ad68f548fbd7" />
 
@@ -41,7 +43,7 @@ Click General to access display settings.
 
 <br>
 
-# Resolution Settings
+## Resolution Settings
 
 <img width="480" height="480" alt="resolution" src="https://github.com/user-attachments/assets/b218ba85-7018-45d0-b9ce-a6ac1fb73186" />
 
@@ -49,7 +51,7 @@ The resolution list shows all available display modes supported by your graphics
 
 <br>
 
-# FOV Adjustment
+## FOV Adjustment
 
 <img width="480" height="480" alt="fov1" src="https://github.com/user-attachments/assets/296ad6ad-dc22-4ae8-b167-37dc439b94f3" />
 
@@ -57,19 +59,17 @@ Use the slider to adjust the field of view to your preference. The change takes 
 
 <br>
 
-# FOV in Gameplay
+## FOV in Gameplay
 
-<img width="1920" height="800" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 04 72" src="https://github.com/user-attachments/assets/8100d021-90b3-4637-8e3d-d2305dccb292" />
-
-FOV adjustment in gameplay using the slider.
-
-<br>
-
-<img width="1920" height="800" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 26 64" src="https://github.com/user-attachments/assets/402e25f6-36c6-4ad5-b6ce-05e24c5983f0" />
+<img width="1920" height="1080" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 04 72" src="https://github.com/user-attachments/assets/8100d021-90b3-4637-8e3d-d2305dccb292" />
 
 FOV adjustment in gameplay using the slider.
 
 <br>
+
+<img width="1920" height="1080" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 26 64" src="https://github.com/user-attachments/assets/402e25f6-36c6-4ad5-b6ce-05e24c5983f0" />
+
+FOV adjustment in gameplay using the slider.
 
 # Main Menu Options
 
