@@ -1,6 +1,6 @@
 # Installation Guide
 
-## Important
+# Important
 
 If you have an existing game installation, uninstall it completely. A fresh installation is required for OpenPhantom.
 
