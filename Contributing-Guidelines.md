@@ -54,7 +54,7 @@ Do not include proprietary code, copyrighted material, or unauthorized reverse e
 
 ## Communication
 
-Use the Discord server for questions, discussions, and coordination.
+Use the [Discord](https://discord.gg/73UbZN2y7x) server for questions, discussions, and coordination.
 
 Be respectful and constructive in all interactions. Disagreements should focus on ideas, not individuals.
 
@@ -74,7 +74,7 @@ Test changes across supported platforms when possible.
 
 Report bugs with clear steps to reproduce and relevant system information.
 
-Use the project logging and diagnostic tools to verify behavior.
+Use the project logging and diagnostic tools to verify behaviour.
 
 ## Documentation
 
