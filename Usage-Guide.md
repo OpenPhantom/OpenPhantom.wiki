@@ -45,7 +45,7 @@ Click General to access display settings.
 
 ## Resolution Settings
 
-<img width="480" height="480" alt="resolution" src="https://github.com/user-attachments/assets/b218ba85-7018-45d0-b9ce-a6ac1fb73186" />
+<img width="480" alt="resolution" src="https://github.com/user-attachments/assets/b218ba85-7018-45d0-b9ce-a6ac1fb73186" />
 
 The resolution list shows all available display modes supported by your graphics adapter. Select your desired resolution and click the apply resolution change button to take effect immediately.
 
@@ -61,7 +61,7 @@ Use the slider to adjust the field of view to your preference. The change takes 
 
 ## FOV in Gameplay
 
-<img width="1920" height="1080" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 04 72" src="https://github.com/user-attachments/assets/8100d021-90b3-4637-8e3d-d2305dccb292" />
+<img width="480" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 04 72" src="https://github.com/user-attachments/assets/8100d021-90b3-4637-8e3d-d2305dccb292" />
 
 FOV adjustment in gameplay using the slider.
 
