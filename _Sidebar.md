@@ -8,7 +8,7 @@
 
 [Installation Guide](Installation-Guide)
 
-[Usage Guide](Usage-Guide)
+[In Game Settings](In-Game-Settings)
 
 [Patches and Configuration](Patches-and-Configuration)
 
