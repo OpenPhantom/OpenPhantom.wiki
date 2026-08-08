@@ -9,9 +9,11 @@
 
 You can also follow the visual guide below.
 
+<br><br><br><br>
+
 # Display Settings
 
-## Main Menu Options
+#### Main Menu Options
 
 <img width="864" alt="mainoptions" src="https://github.com/user-attachments/assets/30457a42-e97b-411d-91c4-1eac6611a5e9" />
 
@@ -19,7 +21,7 @@ Click the Options button to proceed to the next menu.
 
 <br>
 
-## Main Menu General Tab
+#### Main Menu General Tab
 
 <img width="864" alt="generalmain" src="https://github.com/user-attachments/assets/2dddac65-96b2-43aa-9324-35bc02d092f0" />
 
@@ -27,7 +29,7 @@ Click General to access display settings.
 
 <br>
 
-## Game Options
+#### Game Options
 
 <img width="864" alt="gameoptions" src="https://github.com/user-attachments/assets/0ce40d2c-d9ce-4227-a8cf-915118582b53" />
 
@@ -35,7 +37,7 @@ Open the in-game menu and select Options.
 
 <br>
 
-## Game General Settings
+#### Game General Settings
 
 <img width="864" alt="gamegeneral" src="https://github.com/user-attachments/assets/a1793541-ab12-4b78-9236-ad68f548fbd7" />
 
@@ -43,7 +45,7 @@ Click General to access display settings.
 
 <br>
 
-## Resolution Settings
+#### Resolution Settings
 
 <img width="864" alt="resolution" src="https://github.com/user-attachments/assets/b218ba85-7018-45d0-b9ce-a6ac1fb73186" />
 
@@ -51,7 +53,7 @@ The resolution list shows all available display modes supported by your graphics
 
 <br>
 
-## FOV Adjustment
+#### FOV Adjustment
 
 <img width="864" alt="fov1" src="https://github.com/user-attachments/assets/296ad6ad-dc22-4ae8-b167-37dc439b94f3" />
 
@@ -59,7 +61,7 @@ Use the slider to adjust the field of view to your preference. The change takes 
 
 <br>
 
-## FOV in Gameplay
+#### FOV in Gameplay
 
 <img width="2560" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 04 72" src="https://github.com/user-attachments/assets/8100d021-90b3-4637-8e3d-d2305dccb292" />
 
@@ -71,7 +73,7 @@ FOV adjustment in gameplay using the slider.
 
 FOV adjustment in gameplay using the slider.
 
-# Main Menu Options
+#### Main Menu Options
 
 <img width="864" alt="mainoptions" src="https://github.com/user-attachments/assets/8a648495-3361-4999-b472-7c3a62f67e6b" />
 
@@ -79,7 +81,11 @@ Click the Options button to proceed to the next menu.
 
 <br>
 
-# Main Menu Controls Options
+<br><br><br><br>
+
+# Control Options
+
+#### Main Menu Controls Options
 
 <img width="864" alt="controlmain" src="https://github.com/user-attachments/assets/0d52b5a3-f189-4c9f-8627-5aa28373e85d" />
 
@@ -87,7 +93,7 @@ Click Control Options to access control settings.
 
 <br>
 
-# Game Options
+#### Game Options
 
 <img width="864" alt="gameoptions" src="https://github.com/user-attachments/assets/aba36309-2208-4b11-9307-f7ccb436b856" />
 
@@ -95,7 +101,7 @@ Open the in-game menu and select Options.
 
 <br>
 
-# Game Control Options
+#### Game Control Options
 
 <img width="864" alt="gamecontrol" src="https://github.com/user-attachments/assets/66695a6b-967e-464f-ab83-fec3ddc3be47" />
 
@@ -103,7 +109,7 @@ Click Control Options to access control settings.
 
 <br>
 
-# Strafe and Freelook Options
+#### Strafe and Freelook Options
 
 <img width="864" alt="strafefree" src="https://github.com/user-attachments/assets/909a0951-4f72-438b-b980-b05943668585" />
 
@@ -111,7 +117,7 @@ Strafe enables sideways movement independent of camera direction, like modern sh
 
 <br>
 
-# Strafe Mode
+#### Strafe Mode
 
 <img width="864" alt="strafe" src="https://github.com/user-attachments/assets/0bda2a3c-3cbd-43bb-a15a-a3074399b4a1" />
 
@@ -119,7 +125,7 @@ Strafe allows your character to move left and right independently from where you
 
 <br>
 
-# Freelook Mode
+#### Freelook Mode
 
 <img width="864" alt="freelook" src="https://github.com/user-attachments/assets/91b3f38d-c867-49b6-bbeb-1ddf2be261b9" />
 
@@ -127,7 +133,7 @@ Freelook allows you to look around with the mouse independent of movement direct
 
 <br>
 
-# Modern Control Settings
+#### Modern Control Settings
 
 <img width="864" alt="image" src="https://github.com/user-attachments/assets/13383b53-93af-445c-852b-cd12d2abbded" />
 
@@ -135,7 +141,7 @@ Enable both strafe and freelook for a modern control system that feels comfortab
 
 <br>
 
-# Mouse Speed Settings
+#### Mouse Speed Settings
 
 <img width="864" alt="mousespeed" src="https://github.com/user-attachments/assets/4e497bf2-7294-497c-963c-e22aa23bdb8b" />
 
