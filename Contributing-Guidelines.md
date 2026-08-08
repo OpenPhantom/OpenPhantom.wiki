@@ -6,7 +6,7 @@ OpenPhantom welcomes contributions from developers, reverse engineers, modders, 
 
 Before contributing, familiarize yourself with the project structure and goals. Review the main wiki page and current development focus.
 
-Join the Discord community to discuss ideas, ask questions, and coordinate work with other contributors.
+Join the [Discord](https://discord.gg/73UbZN2y7x) community to discuss ideas, ask questions, and coordinate work with other contributors.
 
 ## Areas for Contribution
 
