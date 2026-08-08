@@ -12,6 +12,8 @@
 
 [Patches and Configuration](Patches-and-Configuration)
 
+[Issues](Issues)
+
 ## Development
 
 [Currently Working On Spoilers](Currently-Working-On-Spoilers)
