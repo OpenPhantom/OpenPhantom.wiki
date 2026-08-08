@@ -1,43 +1,42 @@
-# Open Phantom Wiki
+# Open Phantom
 
-Open Phantom is a restoration and enhancement project for classic gameplay. This wiki provides complete documentation for installation, usage, and development.
+Open Phantom is a decompilation and restoration project for classic gameplay. The project reconstructs the original source code while modernizing the engine through targeted fixes, quality-of-life improvements, and developer tools.
+
+## Overview
+
+The decompilation effort produces readable, recompilable source code from the original binary. This enables precise understanding of game behavior, identification of bugs in the original design, and development of targeted fixes that preserve authorial intent.
+
+The restoration work applies these fixes to create a modernized version that runs on contemporary systems without compromising the original experience.
+
+## Features
+
+Resolution and Display
+Support for modern aspect ratios and resolution scaling without the original 4:3 constraint. Display modes extend beyond the legacy 640x480 limitation, with proper handling of wide-screen presentations and HUD scaling.
+
+Camera and Controls
+Mouse-look functionality replaces the original input method with direct camera control. Strafing and freelook modes provide movement options independent of camera direction. The upper body responds naturally to turning with appropriate animation blending.
+
+Performance
+Frame rate is no longer locked to 30 FPS. The engine compensates camera damping, animation timing, and simulation substeps at variable framerates to preserve feel and behavior across different hardware.
+
+Audio
+Music pause is properly wired to window focus events, preventing audio from looping indefinitely in the background.
+
+Rendering
+View distance and fog coupling scales appropriately with resolution changes. Decal rendering works correctly under Direct3D 9 translation layers. HUD elements maintain aspect-correct proportions at any resolution.
 
 ## Documentation
 
-### Getting Started
-- Installation Guide
-- Usage Guide
-- Patches and Configuration
+For installation and setup instructions, see Installation Guide.
 
-### Development
-- Tools and Add-ons
-- Contributing Guidelines
-- API Reference
+For feature details and configuration, see Usage Guide.
 
-### Support
-- Troubleshooting
-- FAQ
+For patching and customization through the configuration system, see Patches and Configuration.
 
-## Project Overview
+For modding tools and development resources, see Tools and Add-ons.
 
-Open Phantom adds modern quality-of-life improvements and development tools to the classic experience. Key additions include high-resolution support, field of view customization, modern controller integration, and a suite of modding tools.
+## Project Structure
 
-### Features
+The system uses a modular loader architecture. Each feature is independently enabled or disabled through configuration. Removing a feature removes its DLL from the mods folder; no other changes are necessary.
 
-Resolution Scaling: Play at native monitor resolution from 800x600 to 4K.
-
-FOV Adjustment: Customize field of view between 60 and 120 degrees.
-
-Controller Support: Full gamepad integration with button remapping and multiple control schemes including strafe mode and freecam mode.
-
-Modding Tools: Blender add-ons for asset creation and a dedicated map editor.
-
-Configuration: Easy customization through INI-based patch system.
-
-## Navigation
-
-New users should start with the Installation Guide, then proceed to the Usage Guide for an overview of available features.
-
-For modders and contributors, see Tools and Add-ons and Contributing Guidelines.
-
-If you encounter issues, consult the Troubleshooting section or open an issue on the project repository.
+All configuration is handled through a single INI file located next to the executable.
