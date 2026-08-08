@@ -18,8 +18,6 @@
 
 [Tools and Add-ons](Tools-and-Add-ons)
 
-[Contributing Guidelines](Contributing-Guidelines)
-
 ## Support
 
 [Troubleshooting](Troubleshooting)
