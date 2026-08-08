@@ -36,7 +36,7 @@ Copy the entire contents into your game installation directory next to `WMAIN.ex
 
 ## Step 3: Configure In-Game Settings
 
-Launch the game and follow the [In Game Settings](https://github.com/OpenPhantom/OpenPhantom/wiki/Usage-Guide) guide to configure gameplay, controls, and display options.
+Launch the game and follow the [In Game Settings](https://github.com/OpenPhantom/OpenPhantom/wiki/In-Game-Settings) guide to configure gameplay, controls, and display options.
 
 ## Support
 
