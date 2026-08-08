@@ -7,7 +7,7 @@
 5. Configure mouse sensitivity, strafe, and freelook options
 6. Click Apply and close the menu to use the new settings immediately
 
-You can also follow the visual guide below.
+You can also follow the visual guide below with some more information on each step.
 
 <br><br><br><br>
 
