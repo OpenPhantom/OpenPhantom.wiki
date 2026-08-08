@@ -13,7 +13,7 @@ You can also follow the visual guide below.
 
 ## Main Menu Options
 
-<img width="480" alt="mainoptions" src="https://github.com/user-attachments/assets/30457a42-e97b-411d-91c4-1eac6611a5e9" />
+<img width="864" alt="mainoptions" src="https://github.com/user-attachments/assets/30457a42-e97b-411d-91c4-1eac6611a5e9" />
 
 Click the Options button to proceed to the next menu.
 
@@ -21,7 +21,7 @@ Click the Options button to proceed to the next menu.
 
 ## Main Menu General Tab
 
-<img width="480" alt="generalmain" src="https://github.com/user-attachments/assets/2dddac65-96b2-43aa-9324-35bc02d092f0" />
+<img width="864" alt="generalmain" src="https://github.com/user-attachments/assets/2dddac65-96b2-43aa-9324-35bc02d092f0" />
 
 Click General to access display settings.
 
@@ -29,7 +29,7 @@ Click General to access display settings.
 
 ## Game Options
 
-<img width="480" alt="gameoptions" src="https://github.com/user-attachments/assets/0ce40d2c-d9ce-4227-a8cf-915118582b53" />
+<img width="864" alt="gameoptions" src="https://github.com/user-attachments/assets/0ce40d2c-d9ce-4227-a8cf-915118582b53" />
 
 Open the in-game menu and select Options.
 
@@ -37,7 +37,7 @@ Open the in-game menu and select Options.
 
 ## Game General Settings
 
-<img width="480" alt="gamegeneral" src="https://github.com/user-attachments/assets/a1793541-ab12-4b78-9236-ad68f548fbd7" />
+<img width="864" alt="gamegeneral" src="https://github.com/user-attachments/assets/a1793541-ab12-4b78-9236-ad68f548fbd7" />
 
 Click General to access display settings.
 
@@ -45,7 +45,7 @@ Click General to access display settings.
 
 ## Resolution Settings
 
-<img width="480" alt="resolution" src="https://github.com/user-attachments/assets/b218ba85-7018-45d0-b9ce-a6ac1fb73186" />
+<img width="864" alt="resolution" src="https://github.com/user-attachments/assets/b218ba85-7018-45d0-b9ce-a6ac1fb73186" />
 
 The resolution list shows all available display modes supported by your graphics adapter. Select your desired resolution and click the apply resolution change button to take effect immediately.
 
@@ -53,7 +53,7 @@ The resolution list shows all available display modes supported by your graphics
 
 ## FOV Adjustment
 
-<img width="480" alt="fov1" src="https://github.com/user-attachments/assets/296ad6ad-dc22-4ae8-b167-37dc439b94f3" />
+<img width="864" alt="fov1" src="https://github.com/user-attachments/assets/296ad6ad-dc22-4ae8-b167-37dc439b94f3" />
 
 Use the slider to adjust the field of view to your preference. The change takes effect immediately in the main menu, and you can see the difference in-game before closing the menu.
 
@@ -73,7 +73,7 @@ FOV adjustment in gameplay using the slider.
 
 # Main Menu Options
 
-<img width="480" alt="mainoptions" src="https://github.com/user-attachments/assets/8a648495-3361-4999-b472-7c3a62f67e6b" />
+<img width="864" alt="mainoptions" src="https://github.com/user-attachments/assets/8a648495-3361-4999-b472-7c3a62f67e6b" />
 
 Click the Options button to proceed to the next menu.
 
@@ -81,7 +81,7 @@ Click the Options button to proceed to the next menu.
 
 # Main Menu Controls Options
 
-<img width="480" alt="controlmain" src="https://github.com/user-attachments/assets/0d52b5a3-f189-4c9f-8627-5aa28373e85d" />
+<img width="864" alt="controlmain" src="https://github.com/user-attachments/assets/0d52b5a3-f189-4c9f-8627-5aa28373e85d" />
 
 Click Control Options to access control settings.
 
@@ -89,7 +89,7 @@ Click Control Options to access control settings.
 
 # Game Options
 
-<img width="480" alt="gameoptions" src="https://github.com/user-attachments/assets/aba36309-2208-4b11-9307-f7ccb436b856" />
+<img width="864" alt="gameoptions" src="https://github.com/user-attachments/assets/aba36309-2208-4b11-9307-f7ccb436b856" />
 
 Open the in-game menu and select Options.
 
@@ -97,7 +97,7 @@ Open the in-game menu and select Options.
 
 # Game Control Options
 
-<img width="480" alt="gamecontrol" src="https://github.com/user-attachments/assets/66695a6b-967e-464f-ab83-fec3ddc3be47" />
+<img width="864" alt="gamecontrol" src="https://github.com/user-attachments/assets/66695a6b-967e-464f-ab83-fec3ddc3be47" />
 
 Click Control Options to access control settings.
 
@@ -105,7 +105,7 @@ Click Control Options to access control settings.
 
 # Strafe and Freelook Options
 
-<img width="480" alt="strafefree" src="https://github.com/user-attachments/assets/909a0951-4f72-438b-b980-b05943668585" />
+<img width="864" alt="strafefree" src="https://github.com/user-attachments/assets/909a0951-4f72-438b-b980-b05943668585" />
 
 Strafe enables sideways movement independent of camera direction, like modern shooter games. Freelook enables direct mouse control of the camera without affecting movement direction. You can enable one or both for modern control mechanics on both keyboard and controller.
 
@@ -113,7 +113,7 @@ Strafe enables sideways movement independent of camera direction, like modern sh
 
 # Strafe Mode
 
-<img width="480" alt="strafe" src="https://github.com/user-attachments/assets/0bda2a3c-3cbd-43bb-a15a-a3074399b4a1" />
+<img width="864" alt="strafe" src="https://github.com/user-attachments/assets/0bda2a3c-3cbd-43bb-a15a-a3074399b4a1" />
 
 Strafe allows your character to move left and right independently from where you are looking, similar to modern shooter games.
 
@@ -121,7 +121,7 @@ Strafe allows your character to move left and right independently from where you
 
 # Freelook Mode
 
-<img width="480" alt="freelook" src="https://github.com/user-attachments/assets/91b3f38d-c867-49b6-bbeb-1ddf2be261b9" />
+<img width="864" alt="freelook" src="https://github.com/user-attachments/assets/91b3f38d-c867-49b6-bbeb-1ddf2be261b9" />
 
 Freelook allows you to look around with the mouse independent of movement direction, similar to modern shooter games.
 
@@ -129,7 +129,7 @@ Freelook allows you to look around with the mouse independent of movement direct
 
 # Modern Control Settings
 
-<img width="480" alt="image" src="https://github.com/user-attachments/assets/13383b53-93af-445c-852b-cd12d2abbded" />
+<img width="864" alt="image" src="https://github.com/user-attachments/assets/13383b53-93af-445c-852b-cd12d2abbded" />
 
 Enable both strafe and freelook for a modern control system that feels comfortable to players familiar with contemporary shooter games.
 
@@ -137,6 +137,6 @@ Enable both strafe and freelook for a modern control system that feels comfortab
 
 # Mouse Speed Settings
 
-<img width="480" alt="mousespeed" src="https://github.com/user-attachments/assets/4e497bf2-7294-497c-963c-e22aa23bdb8b" />
+<img width="864" alt="mousespeed" src="https://github.com/user-attachments/assets/4e497bf2-7294-497c-963c-e22aa23bdb8b" />
 
 Adjust mouse sensitivity to control how fast the camera responds to mouse movement. Use the slider to find your preferred speed.
