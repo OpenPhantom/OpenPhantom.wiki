@@ -61,13 +61,13 @@ Use the slider to adjust the field of view to your preference. The change takes 
 
 ## FOV in Gameplay
 
-<img width="480" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 04 72" src="https://github.com/user-attachments/assets/8100d021-90b3-4637-8e3d-d2305dccb292" />
+<img width="1920" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 04 72" src="https://github.com/user-attachments/assets/8100d021-90b3-4637-8e3d-d2305dccb292" />
 
 FOV adjustment in gameplay using the slider.
 
 <br>
 
-<img width="480" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 26 64" src="https://github.com/user-attachments/assets/402e25f6-36c6-4ad5-b6ce-05e24c5983f0" />
+<img width="1920" alt="Star Wars Episode 1 The Phantom Menace Screenshot 2026 08 08 - 13 57 26 64" src="https://github.com/user-attachments/assets/402e25f6-36c6-4ad5-b6ce-05e24c5983f0" />
 
 FOV adjustment in gameplay using the slider.
 
