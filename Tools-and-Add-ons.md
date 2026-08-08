@@ -1,1 +1,1 @@
-Work in progress..
+see [Currently Working on Spoilers](https://github.com/OpenPhantom/OpenPhantom/wiki/Currently-Working-On-Spoilers)
