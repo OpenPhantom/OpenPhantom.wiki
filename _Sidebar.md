@@ -20,8 +20,6 @@
 
 [Contributing Guidelines](Contributing-Guidelines)
 
-[API Reference](API-Reference)
-
 ## Support
 
 [Troubleshooting](Troubleshooting)
