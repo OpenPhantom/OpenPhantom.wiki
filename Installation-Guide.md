@@ -26,9 +26,9 @@ Complete the installation.
 
 Download the OpenPhantom patch from the releases page:
 
-https://github.com/OpenPhantom/OpenPhantom/releases/tag/v0.2.0
+https://github.com/OpenPhantom/OpenPhantom/releases/tag/v0.2.1
 
-Download `OpenPhantom-patch-v0.2.0.zip` from the bottom of the page.
+Download `OpenPhantom-patch-v0.2.1.zip` from the bottom of the page.
 
 Extract the ZIP file. You will see a folder containing all DLLs and a mods folder.
 
