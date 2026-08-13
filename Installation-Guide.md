@@ -26,7 +26,7 @@ Complete the installation.
 
 Download the OpenPhantom patch from the releases page:
 
-https://github.com/OpenPhantom/OpenPhantom/releases/tag/v0.2.1
+https://github.com/OpenPhantom/OpenPhantom/releases/tag/0.2.1
 
 Download `OpenPhantom-patch-v0.2.1.zip` from the bottom of the page.
 
