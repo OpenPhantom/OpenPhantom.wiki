@@ -18,7 +18,7 @@ Download `OpenPhantom_Installer.exe` from the bottom of the page.
 
 Mount your game disc or ISO file, then run the installer and point it to the disc or ISO path.
 
-When you reach the Optional Extras page, select all of the extras that you want you can select everything or choose only which extras you want the choice is up to you.
+When you reach the Select Components page, select all of the extras that you want you can select everything or choose only which extras you want the choice is up to you.
 
 Complete the installation.
 
