@@ -12,7 +12,7 @@ A legally obtained copy of Star Wars Episode I: The Phantom Menace for PC on dis
 
 Download the 64-bit installer from the releases page:
 
-https://github.com/OpenPhantom/OpenPhantom/releases/tag/i1.0
+https://github.com/OpenPhantom/OpenPhantom/releases/tag/i1.1
 
 Download `OpenPhantom_Installer.exe` from the bottom of the page.
 
