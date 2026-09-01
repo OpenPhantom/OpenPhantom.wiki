@@ -21,17 +21,63 @@ Your copy can be provided as:
 
 OpenPhantom does **not** include the original game data.
 
+## Linux and the Steam Deck
+
+OpenPhantom runs under Wine and Proton, including the Steam Deck. The installer runs there too, and converts the movies and menu artwork during installation exactly as it does on Windows, so every step below is the same one.
+
+This is the configuration it was tested with, on a Steam Deck under Lutris and on a Linux Mint desktop. Other setups may well work; these are the parts that mattered.
+
+Set this up first, then follow Step 1 below like everyone else. There is no separate Linux installer and no separate set of steps.
+
+### Runner
+
+**Lutris**, with **Proton GE 10-32**.
+
+### Wine DLL overrides, and this one is not optional
+
+`WINEDLLOVERRIDES` must contain:
+
+```
+dinput.dll=n,b
+```
+
+OpenPhantom's loader **is** `dinput.dll`. It takes that name and forwards every call it does not handle on to the real one. Without this override Wine loads its own built-in dinput instead, the loader is never loaded, and **none of the patches are applied**.
+
+The game still starts, and it looks completely untouched, which is exactly what makes this worth checking first.
+
+### Point the runner at the game, not the launcher
+
+Set the executable to `WMAIN.EXE`, not `TPM.EXE`, which is the original 1999 launcher.
+
+### Checking it worked
+
+The patches write `engine_fixes.log` beside `WMAIN.EXE` every time the game starts. **No log at all means the loader never ran**, and the DLL override is the first thing to check.
+
+On Linux the log also names the two settings the patches choose for themselves:
+
+```
+[fmv_player] the movie surface is a child of the game's window rather than a window of its own
+[fmv_player] running under Wine, so libVLC's video output is 'gdi' rather than libVLC's own choice
+```
+
+Nothing needs configuring for those. Cutscene playback and the controller D-pad are adjusted automatically under Wine.
+
 ## Step 1: Install the Game
+
+**This step is the same on Windows and on Linux.** There is one installer and it is used on both:
+on Linux you run this same `.exe` inside your Wine prefix through your runner, rather than double
+clicking it. Everything it does, including converting the movies and the menu artwork, happens on
+both platforms.
 
 Download the latest OpenPhantom release:
 
-https://github.com/OpenPhantom/OpenPhantom/releases/tag/i1.3
+https://github.com/OpenPhantom/OpenPhantom/releases/tag/i1.4
 
 On the release page, download:
 
 `OpenPhantom_Installer.exe`
 
-<img width="1073" height="490" alt="OpenPhantom installer" src="https://github.com/user-attachments/assets/cfb2e7bf-4e17-4d59-8a22-9e643f9e5478" />
+<img width="712" height="369" alt="image" src="https://github.com/user-attachments/assets/a6c36183-acc3-4a08-9788-ff0d456f6293" />
 
 Mount your game disc or ISO, then run the OpenPhantom installer.
 
@@ -92,7 +138,7 @@ Complete the installation once you have selected your desired options.
 
 ## Step 2: Configure In-Game Settings
 
-Launch the game after installation using the desktop shortcut or `WMAIN.exe` in the games installation path.
+Launch the game after installation using the desktop shortcut or `WMAIN.EXE` in the game's installation path. **On Linux, launch it through your runner**, which should already be pointing at `WMAIN.EXE`.
 
 Then follow the [In Game Settings](https://github.com/OpenPhantom/OpenPhantom/wiki/In-Game-Settings) guide to configure:
 
@@ -121,12 +167,14 @@ For technical issues and bugs, please use the project's issue tracker so problem
 
 When reporting an issue, include as much useful information as possible, such as:
 
-* Windows version
+* Windows version, or on Linux your distribution, runner and Proton version
 * Game version
 * OpenPhantom version
 * What you were doing when the problem occurred
 * Any error messages
 * Relevant log files
+
+`engine_fixes.log`, beside `WMAIN.EXE`, is the most useful single file to attach. It records every patch that was applied or refused, and on Linux it also records the settings the patches chose for themselves.
 
 For general help, discussion, and community support, join the OpenPhantom Discord:
 
