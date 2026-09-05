@@ -71,7 +71,7 @@ both platforms.
 
 Download the latest OpenPhantom release:
 
-https://github.com/OpenPhantom/OpenPhantom/releases/tag/i1.4
+https://github.com/OpenPhantom/OpenPhantom/releases/tag/i1.5.0
 
 On the release page, download:
 
