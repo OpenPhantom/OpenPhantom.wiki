@@ -77,7 +77,7 @@ On the release page, download:
 
 `OpenPhantom_Installer.exe`
 
-<img width="712" height="369" alt="image" src="https://github.com/user-attachments/assets/a6c36183-acc3-4a08-9788-ff0d456f6293" />
+<img width="899" height="389" alt="image" src="https://github.com/user-attachments/assets/4e132666-2c0a-44b1-bd2e-9c2bd013a788" />
 
 Mount your game disc or ISO, then run the OpenPhantom installer.
 
