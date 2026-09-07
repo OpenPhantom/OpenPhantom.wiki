@@ -136,20 +136,90 @@ Ultrawide resolutions are supported.
 
 Complete the installation once you have selected your desired options.
 
-## Step 2: Configure In-Game Settings
+## Step 2: Starting the game
 
-Launch the game after installation using the desktop shortcut or `WMAIN.EXE` in the game's installation path. **On Linux, launch it through your runner**, which should already be pointing at `WMAIN.EXE`.
+Launch the game using the desktop shortcut or `WMAIN.EXE` in the game's installation path. **On Linux, launch it through your runner**, which should already be pointing at `WMAIN.EXE`.
 
-Then follow the [In Game Settings](https://github.com/OpenPhantom/OpenPhantom/wiki/In-Game-Settings) guide to configure:
+**The installer has already set the things most people change first**, including your resolution, a frame rate cap and a controller layout, so the game is playable straight away. The rest of this page is only needed if you want to adjust something.
 
-* Display settings
-* Resolution
-* Controls
-* Mouse look
-* Gameplay options
-* Other OpenPhantom settings
+## Step 3: Settings, and where they live
 
-The installer can also configure some initial settings for you, including a starting resolution, frame-rate cap, and controller layout.
+There are two places settings live, and the split is deliberate.
+
+**The game's own menus are the ones it shipped with.** Resolution, sound, subtitles, difficulty and the control bindings are all where they always were.
+
+**Everything OpenPhantom adds is in the OpenPhantom menu**, an overlay you open while the game runs.
+
+Earlier versions of OpenPhantom added four extra widgets to the game's own screens. They are gone by default, and those screens now look exactly as they did in 1999. Nothing was lost: every one of those settings has a row in the OpenPhantom menu instead, and a single switch there puts them all back if you prefer them where they were.
+
+### Setting your resolution
+
+This is on the game's own options screen, and it has not moved. You can reach it from the main menu or by pausing during play.
+
+<img width="864" alt="mainoptions" src="https://github.com/user-attachments/assets/30457a42-e97b-411d-91c4-1eac6611a5e9" />
+
+Click **Options**.
+
+<img width="864" alt="generalmain" src="https://github.com/user-attachments/assets/2dddac65-96b2-43aa-9324-35bc02d092f0" />
+
+Click **General** to reach the display settings.
+
+<img width="864" alt="resolution" src="https://github.com/user-attachments/assets/b218ba85-7018-45d0-b9ce-a6ac1fb73186" />
+
+The list shows every display mode your graphics adapter supports. Choose one and click the apply button; it takes effect immediately.
+
+Remember that the menu artwork was generated at the resolution you chose during installation. If you move a long way from it, delete the `menu_hd` folder and run the installer again to regenerate the artwork.
+
+### Opening the OpenPhantom menu
+
+Press **F6**, or the key directly below Escape.
+
+That key is the backtick on a British or American keyboard and the caret on a German one, and on several layouts it is not there at all, which is why F6 exists as well.
+
+**On a Steam Deck, F6 through the virtual keyboard is the easy way in.**
+
+You can bind it to anything you like from the **Key that opens this menu** row at the bottom of OpenPhantom Utilities.
+
+The menu has two tabs. **OpenPhantom** holds the settings and cheats this project adds. **Original cheats** holds the game's own 1999 codes, eleven toggles and sixteen one-shot effects, which you no longer have to type in.
+
+### OpenPhantom Utilities
+
+The settings group, and where the game's own extra options went. Rows with a range beside their name are sliders: the track sits on its own line underneath, and the picture follows as you drag.
+
+| Row | What it does |
+|---|---|
+| **Draw distance** | How far the world is drawn, 1.0 to 2.5 |
+| **Draw distance follows the frame rate** | Backs the distance off in a heavy scene and gives it back when the scene clears. At the default distance it does nothing |
+| **Keep the draw distance** | Pins it at exactly what you set. Read the row before leaving this on: one of the things it turns off is a guard against memory corruption |
+| **No fog** | Removes the distance fog entirely |
+| **Fog thickness** | Where the fog band ends, 0.25 to 1.0. Lower is nearer and thicker |
+| **Fog follows the draw distance** | Keeps the two coupled, so raising one is not wasted |
+| **Field of view** | Aspect correct, and it takes effect as you drag |
+| **Free look** | Mouse look. Off by default, because it changes the control scheme rather than fixing a fault |
+| **Strafe** | Walking sideways, independent of where you are looking |
+| **Camera follows you** | An optional camera that follows the direction you are facing. Turns free look on, since it needs it |
+| **Steer a jump in the air** | Optional control of a jump after it has left the ground. Needs free look |
+| **Mouse speed** | Mouse sensitivity |
+| **Show extra menu options** | Puts the field of view, free look, strafe and mouse speed back onto the game's own screens. Takes effect the next time you start the game |
+| **Subtitle size** | 0.50 to 3.0. Subtitles already scale with your resolution; this adjusts that size |
+| **Dev menu size** | The size of this menu itself, 0.33 to 4.0 |
+| **Key that opens this menu** | Bind it to whatever you like |
+
+**Free look and Strafe together** give a control scheme close to a modern shooter: the mouse looks around independently, and you move sideways without turning. They work on keyboard and on a controller. Either can be used on its own.
+
+### OpenPhantom Cheats
+
+Nine of them: unlimited ammunition, unlimited health, invincible NPCs, one-shot NPCs, giant player, tiny player, no clip, jump boost with a multiplier you can type, and a free camera.
+
+The free camera needs a teleport key bound first, and the row directly above it is where you bind it. No clip and the free camera cannot both be on, since both move the player.
+
+### Everything you change is saved for you
+
+Every row writes to `engine_fixes.ini`, beside `WMAIN.EXE`, so your settings survive restarting the game.
+
+You can edit that file by hand instead if you prefer. It has one section per component and a comment above every key explaining what it does. The file is optional: every setting has the same default in the code, so a missing key simply means the default.
+
+A row that is greyed out and cannot be clicked is one whose engine site did not resolve on your executable. That is deliberate rather than a fault: a row that ticked and did nothing would be worse than one that says plainly it is not available.
 
 ## Installation Notes
 
@@ -174,7 +244,7 @@ When reporting an issue, include as much useful information as possible, such as
 * Any error messages
 * Relevant log files
 
-`engine_fixes.log`, beside `WMAIN.EXE`, is the most useful single file to attach. It records every patch that was applied or refused, and on Linux it also records the settings the patches chose for themselves.
+`engine_fixes.log`, beside `WMAIN.EXE`, is the most useful single file to attach. It records every patch that was applied or refused, and on Linux it also records the settings the patches chose for themselves. Its first line names the version you are running, which is the quickest way to be sure what you have.
 
 For general help, discussion, and community support, join the OpenPhantom Discord:
 
