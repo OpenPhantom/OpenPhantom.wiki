@@ -1,1 +1,0 @@
-Follow the guide [In Game Settings](https://github.com/OpenPhantom/OpenPhantom/wiki/In-Game-Settings)
