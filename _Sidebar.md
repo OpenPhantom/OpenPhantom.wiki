@@ -4,8 +4,6 @@
 
 ## Documentation
 
-[Getting Started](Getting-Started)
-
 [Installation Guide](Installation-Guide)
 
 [Patches and Configuration](Patches-and-Configuration)
