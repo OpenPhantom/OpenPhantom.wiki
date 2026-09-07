@@ -6,8 +6,6 @@
 
 [Installation Guide](Installation-Guide)
 
-[Patches and Configuration](Patches-and-Configuration)
-
 [Known Issues](Known-Issues)
 
 [Issues](Issues)
