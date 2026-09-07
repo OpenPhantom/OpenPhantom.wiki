@@ -164,7 +164,8 @@ Click **Options**.
 
 Click **General** to reach the display settings.
 
-<img width="864" alt="resolution" src="https://github.com/user-attachments/assets/b218ba85-7018-45d0-b9ce-a6ac1fb73186" />
+
+<img width="864" alt="image" src="https://github.com/user-attachments/assets/e6fff021-9767-4403-880b-4e84096710a1" />
 
 The list shows every display mode your graphics adapter supports. Choose one and click the apply button; it takes effect immediately.
 
