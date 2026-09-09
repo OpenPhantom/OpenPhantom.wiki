@@ -23,7 +23,7 @@ OpenPhantom does **not** include the original game data.
 
 ## Linux and the Steam Deck
 
-OpenPhantom runs under Wine and Proton, including the Steam Deck. The installer runs there too, and converts the movies and menu artwork during installation exactly as it does on Windows, so every step below is the same one.
+OpenPhantom runs under Wine and Proton, including the Steam Deck. The installer runs there too, and converts the movies during installation exactly as it does on Windows, so every step below is the same one.
 
 This is the configuration it was tested with, on a Steam Deck under Lutris and on a Linux Mint desktop. Other setups may well work; these are the parts that mattered.
 
@@ -43,7 +43,7 @@ dinput.dll=n,b
 
 OpenPhantom's loader **is** `dinput.dll`. It takes that name and forwards every call it does not handle on to the real one. Without this override Wine loads its own built-in dinput instead, the loader is never loaded, and **none of the patches are applied**.
 
-The game still starts, and it looks completely untouched, which is exactly what makes this worth checking first.
+The game still starts, and it looks completely untouched, so check this before anything else.
 
 ### Point the runner at the game, not the launcher
 
@@ -66,8 +66,7 @@ Nothing needs configuring for those. Cutscene playback and the controller D-pad 
 
 **This step is the same on Windows and on Linux.** There is one installer and it is used on both:
 on Linux you run this same `.exe` inside your Wine prefix through your runner, rather than double
-clicking it. Everything it does, including converting the movies and the menu artwork, happens on
-both platforms.
+clicking it. Everything it does, including converting the movies, happens on both platforms.
 
 Download the latest OpenPhantom release:
 
@@ -101,9 +100,9 @@ On the **Select Components** page, choose which OpenPhantom components you want 
 
 There are three main options:
 
-* **Base Game Only** — installs the original game without OpenPhantom patches or enhancements.
-* **Recommended Fixes** — installs the game with the fixes recommended for most players.
-* **Everything** — installs the complete OpenPhantom experience, including all available fixes, enhancements, and optional extras.
+* **Base Game Only** installs the original game with no OpenPhantom patches at all.
+* **Recommended Fixes** installs the game with the fixes suited to most players.
+* **Everything** installs every fix, enhancement and optional extra.
 
 The default option is **Everything**, which we recommend for the best experience.
 
@@ -122,17 +121,15 @@ You can also choose whether movies should:
 
 The installer converts the movies using the tools included with OpenPhantom. No additional downloads are required.
 
-### HD Menus
+### Starting resolution
 
-Choose the resolution you want the menus to use.
+Choose the size you want the game to start at.
 
-OpenPhantom can generate larger versions of the game's original menu artwork from the files in your own game installation.
-
-**Important:** The menu resolution is selected during installation.
-
-If you later decide to play at a different resolution, remove the `menu_hd` folder from your OpenPhantom installation directory and run the installer again to generate the menus at the new resolution.
+This writes one setting and nothing else. The menus size themselves to whatever resolution you are playing at, so there is no artwork to prepare and no size to commit to: change the resolution later, in the game's own options screen or from the developer menu, and the menus follow.
 
 Ultrawide resolutions are supported.
+
+If you are installing over a copy made by an older version, the installer will offer to delete its `menu_hd` folder. That folder is no longer needed, and keeping it holds the menus at the one size it was made for.
 
 Complete the installation once you have selected your desired options.
 
@@ -169,13 +166,13 @@ Click **General** to reach the display settings.
 
 The list shows every display mode your graphics adapter supports. Choose one and click the apply button; it takes effect immediately.
 
-Remember that the menu artwork was generated at the resolution you chose during installation. If you move a long way from it, delete the `menu_hd` folder and run the installer again to regenerate the artwork.
+The menus follow whatever you choose here. They lay themselves out again at the new size while you watch, so there is nothing to regenerate and no reason to reinstall after changing resolution.
 
 ### Opening the OpenPhantom menu
 
 Press **F6**, or the key directly below Escape.
 
-That key is the backtick on a British or American keyboard and the caret on a German one, and on several layouts it is not there at all, which is why F6 exists as well.
+That key is the backtick on a British or American keyboard and the caret on a German one. On several layouts it is not there at all, so F6 opens the panel too.
 
 **On a Steam Deck, F6 through the virtual keyboard is the easy way in.**
 
@@ -193,6 +190,7 @@ The settings group, and where the game's own extra options went. Rows with a ran
 | **Draw distance follows the frame rate** | Backs the distance off in a heavy scene and gives it back when the scene clears. At the default distance it does nothing |
 | **Keep the draw distance** | Pins it at exactly what you set. Read the row before leaving this on: one of the things it turns off is a guard against memory corruption |
 | **No fog** | Removes the distance fog entirely |
+| **Lightsaber dismemberment** | Severs the limb the blade actually hit, on the killing blow. Off by default, since it changes how the game plays rather than repairing it. Takes effect within about a second |
 | **Fog thickness** | Where the fog band ends, 0.25 to 1.0. Lower is nearer and thicker |
 | **Fog follows the draw distance** | Keeps the two coupled, so raising one is not wasted |
 | **Field of view** | Aspect correct, and it takes effect as you drag |
@@ -207,6 +205,39 @@ The settings group, and where the game's own extra options went. Rows with a ran
 | **Key that opens this menu** | Bind it to whatever you like |
 
 **Free look and Strafe together** give a control scheme close to a modern shooter: the mouse looks around independently, and you move sideways without turning. They work on keyboard and on a controller. Either can be used on its own.
+
+With either of them on, a lightsaber swing can be aimed while it runs. Hold left or right, or push the stick, and the character turns through the swing with the blade following. Before 1.4.3 a swing left along whatever direction you were facing when you pressed attack and nothing moved it after that.
+
+### Window mode
+
+New in 1.4.3, and its own group in the menu. The game can run in a real window rather than filling
+the display.
+
+| Row | What it does |
+|---|---|
+| **Fullscreen (restart to take effect)** | The shape the game shipped with |
+| **Borderless, the whole monitor** | No frame, at the true size of the monitor it is on |
+| **In a window, fixed size** | A caption and a border, at the size below |
+| **In a window you can resize** | The same, with a maximise button and edges you can drag |
+| **Borderless, at the size below** | No frame, at a size you choose |
+| **Window size** | A list of the modes your display reports, with `auto` at the top. `auto` means the size the game is already rendering, and is what a fresh install uses. Choosing a size from the list sets the game's own resolution to match, so the picture is one pixel for one pixel |
+| **Key that frees the mouse** | Scroll Lock by default. Press it to reach the title bar, press it again to give the pointer back |
+| **Alt + this swaps window and screen** | Enter by default |
+| **Stretch the picture to the window** | Turned on for you when you pick a window mode here |
+
+Two things are worth knowing before you try it.
+
+**Leave "Stretch the picture to the window" on.** The menu sets it for you. Without it the game
+builds an exclusive fullscreen device, so asking for a smaller picture sets your real display
+resolution smaller instead of giving you a window.
+
+**Your monitor's own resolution will not fit inside a framed window.** A caption and a border need
+room, so on a 3840x2160 screen a bordered window tops out a little under that. Pick the next size
+down, or use one of the borderless modes.
+
+On Linux this needs a desktop for the window to sit on. It works in a Steam Deck's desktop mode,
+confirmed there, and not in Gaming Mode, which is a fullscreen compositor with no desktop. Leave
+window mode at fullscreen in Gaming Mode.
 
 ### OpenPhantom Cheats
 
