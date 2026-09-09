@@ -49,6 +49,41 @@ The game still starts, and it looks completely untouched, so check this before a
 
 Set the executable to `WMAIN.EXE`, not `TPM.EXE`, which is the original 1999 launcher.
 
+### Controllers, and the Steam Deck's own controls
+
+OpenPhantom reads controllers through XInput. An Xbox pad already is one. Anything else has to be
+presented as one, and that includes the Steam Deck's own sticks and buttons.
+
+**Add the game to Steam as a non-Steam game and launch it from there.** Steam Input then hands the
+game its own controller layout, and the Deck's controls, or almost any pad you plug in, arrive as an
+XInput device. This is the arrangement confirmed working on a Deck, and it is the recommended one.
+
+**On Lutris, right click the game and add it to Steam.** Lutris writes the shortcut for you, with
+the runner, the prefix and the `WINEDLLOVERRIDES` above already attached, so there is nothing to set
+up by hand. Setting the entry up yourself works too: point it at `WMAIN.EXE` and give it the same
+override.
+
+Without it, a Deck in desktop mode looks stranger than a missing controller. The device is there and
+the patch can read it; every field simply comes back as zero, because Steam's desktop layout has the
+sticks and buttons bound to the mouse and the keyboard rather than to the game. Launching from Steam
+replaces that layout and the controls start arriving.
+
+On other Linux machines and on Windows the same route works, and so does anything else that presents
+a pad as XInput, such as DS4Windows for a PlayStation controller.
+
+`engine_fixes.log` tells the three cases apart if a pad does nothing: no controller at all, a
+controller the patch cannot see, and a controller that is connected and reporting nothing. The third
+is the desktop-layout case above.
+
+### Window mode on the Deck comes from desktop mode
+
+These two get treated as one thing, and they are separate. Launching through Steam fixes the
+controller. The window comes from **desktop mode**: a window needs a desktop to sit on, and Gaming
+Mode is a fullscreen compositor without one.
+
+Launch from Steam while in desktop mode and you get both. In Gaming Mode, leave window mode at
+fullscreen.
+
 ### Checking it worked
 
 The patches write `engine_fixes.log` beside `WMAIN.EXE` every time the game starts. **No log at all means the loader never ran**, and the DLL override is the first thing to check.
@@ -92,21 +127,21 @@ For the cleanest installation, choose:
 
 The installer preserves your saved games and settings before removing the old installation and restores them after the new installation is created.
 
-This ensures that your installation contains only the files required by the current OpenPhantom release.
+You end up with only the files the current release needs.
 
 ### Select Components
 
 On the **Select Components** page, choose which OpenPhantom components you want to install.
 
-There are three main options:
+Three options:
 
 * **Base Game Only** installs the original game with no OpenPhantom patches at all.
 * **Recommended Fixes** installs the game with the fixes suited to most players.
 * **Everything** installs every fix, enhancement and optional extra.
 
-The default option is **Everything**, which we recommend for the best experience.
+**Everything** is the default, and the right choice unless you have a reason to trim it.
 
-You can also expand the component list and choose individual components yourself if you want more control over the installation.
+You can also expand the list and pick components individually.
 
 Some fixes are required for the game to work correctly and cannot be disabled.
 
@@ -194,7 +229,7 @@ The settings group, and where the game's own extra options went. Rows with a ran
 | **Fog thickness** | Where the fog band ends, 0.25 to 1.0. Lower is nearer and thicker |
 | **Fog follows the draw distance** | Keeps the two coupled, so raising one is not wasted |
 | **Field of view** | Aspect correct, and it takes effect as you drag |
-| **Free look** | Mouse look. Off by default, because it changes the control scheme rather than fixing a fault |
+| **Free look** | Mouse look. Off by default: it is a different control scheme, not a repair |
 | **Strafe** | Walking sideways, independent of where you are looking |
 | **Camera follows you** | An optional camera that follows the direction you are facing. Turns free look on, since it needs it |
 | **Steer a jump in the air** | Optional control of a jump after it has left the ground. Needs free look |
@@ -220,12 +255,12 @@ the display.
 | **In a window, fixed size** | A caption and a border, at the size below |
 | **In a window you can resize** | The same, with a maximise button and edges you can drag |
 | **Borderless, at the size below** | No frame, at a size you choose |
-| **Window size** | A list of the modes your display reports, with `auto` at the top. `auto` means the size the game is already rendering, and is what a fresh install uses. Choosing a size from the list sets the game's own resolution to match, so the picture is one pixel for one pixel |
+| **Window size** | A list of the modes your display reports, with `auto` at the top. `auto` means the size the game is already rendering, and a fresh install starts there. Choosing a size from the list sets the game's own resolution to match, so the picture is one pixel for one pixel |
 | **Key that frees the mouse** | Scroll Lock by default. Press it to reach the title bar, press it again to give the pointer back |
 | **Alt + this swaps window and screen** | Enter by default |
 | **Stretch the picture to the window** | Turned on for you when you pick a window mode here |
 
-Two things are worth knowing before you try it.
+Two things catch people out.
 
 **Leave "Stretch the picture to the window" on.** The menu sets it for you. Without it the game
 builds an exclusive fullscreen device, so asking for a smaller picture sets your real display
@@ -255,9 +290,9 @@ A row that is greyed out and cannot be clicked is one whose engine site did not 
 
 ## Installation Notes
 
-OpenPhantom is designed to work without an internet connection after you have downloaded the installer.
+Once you have the installer, nothing needs an internet connection.
 
-The installer contains the components it needs and does not download additional files during installation or afterwards.
+Everything it puts on your machine is carried inside it, during installation and afterwards.
 
 Your original game files remain yours. OpenPhantom does not redistribute the original game data.
 
@@ -276,7 +311,7 @@ When reporting an issue, include as much useful information as possible, such as
 * Any error messages
 * Relevant log files
 
-`engine_fixes.log`, beside `WMAIN.EXE`, is the most useful single file to attach. It records every patch that was applied or refused, and on Linux it also records the settings the patches chose for themselves. Its first line names the version you are running, which is the quickest way to be sure what you have.
+`engine_fixes.log`, beside `WMAIN.EXE`, is the most useful single file to attach. It records every patch that was applied or refused, and on Linux it also records the settings the patches chose for themselves. Its first line names the version you are running.
 
 For general help, discussion, and community support, join the OpenPhantom Discord:
 
