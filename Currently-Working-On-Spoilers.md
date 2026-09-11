@@ -1,37 +1,28 @@
-# Blender .baf File Import and Export Tool
+J0nny is currently working on something HUGE... 
 
-A Blender add-on for importing and exporting 3D models, Textures and animations from Star Wars Episode I: The Phantom Menace. Enables users to modify existing models, create new ones, and reimport them into the game.
 
-#### Import
+https://github.com/user-attachments/assets/dd328870-1ea0-48e4-a75b-83999364ca1b
 
-<img width="800" height="388" alt="blender2" src="https://github.com/user-attachments/assets/18944b46-94b3-42fc-b716-c0c0fef7b003" />
+**LATER RELEASE: MULTIPLAYER**
+Multiplayer is planned for the release after the upcoming one.
 
-<br>
+J0nny has been working on multiplayer for OpenPhantom for quite a while now, and development is already pretty far along.
 
-#### Export
+**Team Deathmatch**
+The multiplayer release will include a proper Team Deathmatch mode.
 
-<img width="800" height="406" alt="blender1" src="https://github.com/user-attachments/assets/1b3bc0af-9a0c-470e-9425-94eb68ba8095" />
+**4 Player Co-op**
+And yes:
 
-<br>
+You will be able to play through the campaign together with up to 4 players.
 
-#### Jabba
+**He is currently mainly:**
 
-<img width="800" height="434" alt="blender3" src="https://github.com/user-attachments/assets/38f35eb9-514c-43a0-a48d-c299578cb422" />
+fixing smaller multiplayer bugs
+testing synchronization
+improving stability
+testing the campaign in co-op
 
-<br>
+If everything continues going well, multiplayer should be included in the release after the upcoming one.
 
-#### Watto
-
-<img width="800" height="434" alt="blender4" src="https://github.com/user-attachments/assets/ebe8e4ed-8c90-4b1e-a0c2-fa08ccaf7242" />
-
-<br>
-
-#### Tank
-
-<img width="800" height="433" alt="blender5" src="https://github.com/user-attachments/assets/2a0bdd4d-31ff-4cba-b1c7-28b403b4cdc8" />
-
-<br>
-
-#### Queen
-
-<img width="800" height="434" alt="blender6" src="https://github.com/user-attachments/assets/2d5272f6-3827-4bce-b597-55cbe7156150" />
+So we're probably only talking about a few more weeks before you can try it yourselves.
