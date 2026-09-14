@@ -25,7 +25,7 @@ OpenPhantom does **not** include the original game data.
 
 OpenPhantom runs under Wine and Proton, including on the Steam Deck. The installer runs there too and converts the movies the same way it does on Windows, so the steps below apply to both.
 
-This is what we tested on: a Steam Deck under Lutris and a Linux Mint desktop. Other setups will probably work too. These are the bits that matter.
+This is what we tested on: a Steam Deck under Lutris and a Linux Mint laptop. Other setups will probably work too. These are the bits that matter.
 
 Sort this out first, then carry on from Step 1. There is no separate Linux installer.
 
