@@ -44,7 +44,7 @@ dinput.dll=n,b
 
 OpenPhantom's loader is `dinput.dll`. It sits in front of the real one and passes on anything it doesn't handle. Without the override Wine uses its own built-in dinput, the loader never loads, and **none of the patches are applied**.
 
-The game still starts and looks completely stock, so if nothing seems patched, check this first.
+The game still starts and looks completely stock, so if nothing seems patched, check that part first.
 
 ### Executable
 
