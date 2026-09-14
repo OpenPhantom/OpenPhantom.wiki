@@ -31,7 +31,9 @@ Set this up first, then follow Step 1 below like everyone else. There is no sepa
 
 ### Runner
 
-**Lutris**, with **Proton GE 10-32**.
+**Lutris**, with **Proton GE**, whichever release is current: the version list marks it
+**latest (recommended)**, and that is the one to pick. A fixed older build, 10-32, was the tested
+one for a while and no longer works.
 
 ### Wine DLL overrides, and this one is not optional
 
