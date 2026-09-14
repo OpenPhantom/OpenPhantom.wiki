@@ -7,8 +7,9 @@ through Proton, with a modern installer that works from your own CD. Alongside t
 engineers the game's engine into documented, maintainable source code, with tools for modding and
 editing.
 
-The project has two parts. The patches are useful today: they modify the retail executable in memory
-so the game you already own runs properly. The reconstructed engine is the long-term work.
+The project has two parts. The patches are the part you can use today: they modify the retail
+executable in memory so the game you already own runs properly. The reconstructed engine is the long
+term work.
 
 **[Download the latest release](https://github.com/OpenPhantom/OpenPhantom/releases/latest)** and run
 the installer. It installs the game from your own disc and applies the parts you tick. You need a
@@ -44,13 +45,14 @@ compensated, so a higher frame rate does not change how the game plays.
 ### Input
 
 Mouse look, sideways walking and an optional free look mode. Controllers are read directly through
-XInput, with the right stick looking around, Start pausing and the triggers on the roll, in place of
-the shipped joystick path and its faults.
+XInput, with the right stick looking around, Start pausing and the triggers on the roll, instead of
+the game's own joystick code, which never worked well.
 
 ### Sound and video
 
-The music pauses with window focus instead of looping away in the background, and the SFX volume you
-set is saved correctly. Cutscenes play through a modern decoder, sized to the game's own window.
+The music pauses when the window loses focus instead of carrying on in the background, and the SFX
+volume you set is saved properly. Cutscenes play through a modern decoder, sized to the game's own
+window.
 
 ### Rendering and stability
 

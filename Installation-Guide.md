@@ -23,19 +23,18 @@ OpenPhantom does **not** include the original game data.
 
 ## Linux and the Steam Deck
 
-OpenPhantom runs under Wine and Proton, including the Steam Deck. The installer runs there too, and converts the movies during installation exactly as it does on Windows, so every step below is the same one.
+OpenPhantom runs under Wine and Proton, including on the Steam Deck. The installer runs there too and converts the movies the same way it does on Windows, so the steps below apply to both.
 
-This is the configuration it was tested with, on a Steam Deck under Lutris and on a Linux Mint desktop. Other setups may well work; these are the parts that mattered.
+This is what we tested on: a Steam Deck under Lutris and a Linux Mint desktop. Other setups will probably work too. These are the bits that matter.
 
-Set this up first, then follow Step 1 below like everyone else. There is no separate Linux installer and no separate set of steps.
+Sort this out first, then carry on from Step 1. There is no separate Linux installer.
 
 ### Runner
 
-**Lutris**, with **Proton GE**, whichever release is current: the version list marks it
-**latest (recommended)**, and that is the one to pick. A fixed older build, 10-32, was the tested
-one for a while and no longer works.
+**Lutris**, with **Proton GE**. Pick the version marked **latest (recommended)** in the runner
+list. 10-32 used to be the one we tested with, but it no longer works.
 
-### Wine DLL overrides, and this one is not optional
+### Wine DLL override (required)
 
 `WINEDLLOVERRIDES` must contain:
 
@@ -43,67 +42,65 @@ one for a while and no longer works.
 dinput.dll=n,b
 ```
 
-OpenPhantom's loader **is** `dinput.dll`. It takes that name and forwards every call it does not handle on to the real one. Without this override Wine loads its own built-in dinput instead, the loader is never loaded, and **none of the patches are applied**.
+OpenPhantom's loader is `dinput.dll`. It sits in front of the real one and passes on anything it doesn't handle. Without the override Wine uses its own built-in dinput, the loader never loads, and **none of the patches are applied**.
 
-The game still starts, and it looks completely untouched, so check this before anything else.
+The game still starts and looks completely stock, so if nothing seems patched, check this first.
 
-### Point the runner at the game, not the launcher
+### Executable
 
-Set the executable to `WMAIN.EXE`, not `TPM.EXE`, which is the original 1999 launcher.
+Set the executable to `WMAIN.EXE`. `TPM.EXE` is the original 1999 launcher and you don't want that one.
 
-### Controllers, and the Steam Deck's own controls
+### Controllers (including the Steam Deck's own)
 
-OpenPhantom reads controllers through XInput. An Xbox pad already is one. Anything else has to be
-presented as one, and that includes the Steam Deck's own sticks and buttons.
+OpenPhantom reads controllers through XInput. An Xbox pad is one already. Anything else, the Deck's
+own sticks and buttons included, needs to be presented as one.
 
-**Add the game to Steam as a non-Steam game and launch it from there.** Steam Input then hands the
-game its own controller layout, and the Deck's controls, or almost any pad you plug in, arrive as an
-XInput device. This is the arrangement confirmed working on a Deck, and it is the recommended one.
+**Add the game to Steam as a non-Steam game and launch it from there.** Steam Input then gives the
+game a controller layout, and the Deck's controls (or almost any pad you plug in) show up as an XInput
+device. This is confirmed working on a Deck and it's the way we recommend.
 
-**On Lutris, right click the game and add it to Steam.** Lutris writes the shortcut for you, with
-the runner, the prefix and the `WINEDLLOVERRIDES` above already attached, so there is nothing to set
-up by hand. Setting the entry up yourself works too: point it at `WMAIN.EXE` and give it the same
-override.
+**On Lutris, right click the game and add it to Steam.** Lutris writes the shortcut for you with the
+runner, the prefix and the `WINEDLLOVERRIDES` above already attached. You can set the entry up by hand
+too: point it at `WMAIN.EXE` and give it the same override.
 
-Without it, a Deck in desktop mode looks stranger than a missing controller. The device is there and
-the patch can read it; every field simply comes back as zero, because Steam's desktop layout has the
-sticks and buttons bound to the mouse and the keyboard rather than to the game. Launching from Steam
-replaces that layout and the controls start arriving.
+Without this, a Deck in desktop mode looks odd: the pad is detected, but every input reads as zero,
+because Steam's desktop layout has the sticks and buttons bound to the mouse and keyboard. Launching
+from Steam replaces that layout and the controls start working.
 
-On other Linux machines and on Windows the same route works, and so does anything else that presents
+The same route works on other Linux machines and on Windows, and so does anything else that presents
 a pad as XInput, such as DS4Windows for a PlayStation controller.
 
-`engine_fixes.log` tells the three cases apart if a pad does nothing: no controller at all, a
-controller the patch cannot see, and a controller that is connected and reporting nothing. The third
-is the desktop-layout case above.
+If a pad does nothing, `engine_fixes.log` tells you which of three cases you're in: no controller, a
+controller the patch can't see, or a controller that's connected but reporting nothing. The third one
+is the desktop layout problem above.
 
-### Window mode on the Deck comes from desktop mode
+### Window mode on the Deck
 
-These two get treated as one thing, and they are separate. Launching through Steam fixes the
-controller. The window comes from **desktop mode**: a window needs a desktop to sit on, and Gaming
-Mode is a fullscreen compositor without one.
+Two separate things here. Launching through Steam fixes the controller. Window mode needs **desktop
+mode**, because a window needs a desktop to sit on and Gaming Mode is a fullscreen compositor without
+one.
 
 Launch from Steam while in desktop mode and you get both. In Gaming Mode, leave window mode at
 fullscreen.
 
 ### Checking it worked
 
-The patches write `engine_fixes.log` beside `WMAIN.EXE` every time the game starts. **No log at all means the loader never ran**, and the DLL override is the first thing to check.
+The patches write `engine_fixes.log` beside `WMAIN.EXE` every time the game starts. **No log at all means the loader never ran.** Check the DLL override first.
 
-On Linux the log also names the two settings the patches choose for themselves:
+On Linux the log also shows two settings the patches pick on their own:
 
 ```
 [fmv_player] the movie surface is a child of the game's window rather than a window of its own
 [fmv_player] running under Wine, so libVLC's video output is 'gdi' rather than libVLC's own choice
 ```
 
-Nothing needs configuring for those. Cutscene playback and the controller D-pad are adjusted automatically under Wine.
+You don't need to set those. Cutscene playback and the controller D-pad adjust themselves under Wine.
 
 ## Step 1: Install the Game
 
-**This step is the same on Windows and on Linux.** There is one installer and it is used on both:
-on Linux you run this same `.exe` inside your Wine prefix through your runner, rather than double
-clicking it. Everything it does, including converting the movies, happens on both platforms.
+**This step is the same on Windows and Linux.** There's one installer. On Linux you run the same
+`.exe` through your runner inside the Wine prefix instead of double clicking it. Everything it does,
+movie conversion included, happens on both.
 
 Download the latest OpenPhantom release:
 
@@ -141,7 +138,7 @@ Three options:
 * **Recommended Fixes** installs the game with the fixes suited to most players.
 * **Everything** installs every fix, enhancement and optional extra.
 
-**Everything** is the default, and the right choice unless you have a reason to trim it.
+**Everything** is the default and the right choice for most people.
 
 You can also expand the list and pick components individually.
 
@@ -162,11 +159,11 @@ The installer converts the movies using the tools included with OpenPhantom. No 
 
 Choose the size you want the game to start at.
 
-This writes one setting and nothing else. The menus size themselves to whatever resolution you are playing at, so there is no artwork to prepare and no size to commit to: change the resolution later, in the game's own options screen or from the developer menu, and the menus follow.
+This only writes one setting. The menus scale to whatever resolution you play at, so you can change it later from the game's own options screen or the OpenPhantom menu and the menus will follow.
 
 Ultrawide resolutions are supported.
 
-If you are installing over a copy made by an older version, the installer will offer to delete its `menu_hd` folder. That folder is no longer needed, and keeping it holds the menus at the one size it was made for.
+If you are installing over a copy made by an older version, the installer will offer to delete its `menu_hd` folder. It isn't needed any more, and if you keep it the menus stay stuck at the size it was made for.
 
 Complete the installation once you have selected your desired options.
 
@@ -174,21 +171,21 @@ Complete the installation once you have selected your desired options.
 
 Launch the game using the desktop shortcut or `WMAIN.EXE` in the game's installation path. **On Linux, launch it through your runner**, which should already be pointing at `WMAIN.EXE`.
 
-**The installer has already set the things most people change first**, including your resolution, a frame rate cap and a controller layout, so the game is playable straight away. The rest of this page is only needed if you want to adjust something.
+**The installer has already set up the things most people change first:** resolution, a frame rate cap and a controller layout. The game is playable straight away. The rest of this page is for when you want to tweak something.
 
 ## Step 3: Settings, and where they live
 
-There are two places settings live, and the split is deliberate.
+Settings live in two places.
 
-**The game's own menus are the ones it shipped with.** Resolution, sound, subtitles, difficulty and the control bindings are all where they always were.
+**The game's own menus are unchanged.** Resolution, sound, subtitles, difficulty and control bindings are where they always were.
 
 **Everything OpenPhantom adds is in the OpenPhantom menu**, an overlay you open while the game runs.
 
-Earlier versions of OpenPhantom added four extra widgets to the game's own screens. They are gone by default, and those screens now look exactly as they did in 1999. Nothing was lost: every one of those settings has a row in the OpenPhantom menu instead, and a single switch there puts them all back if you prefer them where they were.
+Earlier versions added four extra widgets to the game's own screens. Those are off by default now, so the screens look like they did in 1999. Every one of those settings has a row in the OpenPhantom menu instead, and there's a switch to put them back on the game's screens if you prefer.
 
 ### Setting your resolution
 
-This is on the game's own options screen, and it has not moved. You can reach it from the main menu or by pausing during play.
+This is in the game's own options screen, from the main menu or the pause menu.
 
 <img width="864" alt="mainoptions" src="https://github.com/user-attachments/assets/30457a42-e97b-411d-91c4-1eac6611a5e9" />
 
@@ -201,15 +198,15 @@ Click **General** to reach the display settings.
 
 <img width="864" alt="image" src="https://github.com/user-attachments/assets/e6fff021-9767-4403-880b-4e84096710a1" />
 
-The list shows every display mode your graphics adapter supports. Choose one and click the apply button; it takes effect immediately.
+The list shows every display mode your graphics card supports. Pick one and click apply. It takes effect straight away.
 
-The menus follow whatever you choose here. They lay themselves out again at the new size while you watch, so there is nothing to regenerate and no reason to reinstall after changing resolution.
+The menus resize to match. There's nothing to regenerate and no need to reinstall after changing resolution.
 
 ### Opening the OpenPhantom menu
 
 Press **F6**, or the key directly below Escape.
 
-That key is the backtick on a British or American keyboard and the caret on a German one. On several layouts it is not there at all, so F6 opens the panel too.
+That's the backtick on a UK or US keyboard and the caret on a German one. Some layouts don't have it at all, so F6 works as well.
 
 **On a Steam Deck, F6 through the virtual keyboard is the easy way in.**
 
@@ -219,21 +216,21 @@ The menu has two tabs. **OpenPhantom** holds the settings and cheats this projec
 
 ### OpenPhantom Utilities
 
-The settings group, and where the game's own extra options went. Rows with a range beside their name are sliders: the track sits on its own line underneath, and the picture follows as you drag.
+The settings group. Rows with a range next to the name are sliders; the track is on the line underneath and the picture updates as you drag.
 
 | Row | What it does |
 |---|---|
 | **Draw distance** | How far the world is drawn, 1.0 to 2.5 |
 | **Draw distance follows the frame rate** | Backs the distance off in a heavy scene and gives it back when the scene clears. At the default distance it does nothing |
-| **Keep the draw distance** | Pins it at exactly what you set. Read the row before leaving this on: one of the things it turns off is a guard against memory corruption |
+| **Keep the draw distance** | Pins it at exactly what you set. Careful with this one: it also turns off a guard against memory corruption |
 | **No fog** | Removes the distance fog entirely |
-| **Lightsaber dismemberment** | Severs the limb the blade actually hit, on the killing blow. Off by default, since it changes how the game plays rather than repairing it. Takes effect within about a second |
+| **Lightsaber dismemberment** | Severs the limb the blade actually hit, on the killing blow. Off by default because it changes how the game plays. Takes effect within about a second |
 | **Fog thickness** | Where the fog band ends, 0.25 to 1.0. Lower is nearer and thicker |
-| **Fog follows the draw distance** | Keeps the two coupled, so raising one is not wasted |
+| **Fog follows the draw distance** | Keeps the two in step |
 | **Field of view** | Aspect correct, and it takes effect as you drag |
-| **Free look** | Mouse look. Off by default: it is a different control scheme, not a repair |
+| **Free look** | Mouse look. Off by default since it's a different control scheme |
 | **Strafe** | Walking sideways, independent of where you are looking |
-| **Camera follows you** | An optional camera that follows the direction you are facing. Turns free look on, since it needs it |
+| **Camera follows you** | The camera follows the direction you face. Turns free look on because it needs it |
 | **Steer a jump in the air** | Optional control of a jump after it has left the ground. Needs free look |
 | **Mouse speed** | Mouse sensitivity |
 | **Show extra menu options** | Puts the field of view, free look, strafe and mouse speed back onto the game's own screens. Takes effect the next time you start the game |
@@ -241,14 +238,14 @@ The settings group, and where the game's own extra options went. Rows with a ran
 | **Dev menu size** | The size of this menu itself, 0.33 to 4.0 |
 | **Key that opens this menu** | Bind it to whatever you like |
 
-**Free look and Strafe together** give a control scheme close to a modern shooter: the mouse looks around independently, and you move sideways without turning. They work on keyboard and on a controller. Either can be used on its own.
+**Free look and Strafe together** give you something close to a modern third person control scheme: the mouse looks around on its own and you can move sideways without turning. Both work on keyboard and controller, and either one works alone.
 
-With either of them on, a lightsaber swing can be aimed while it runs. Hold left or right, or push the stick, and the character turns through the swing with the blade following. Before 1.4.3 a swing left along whatever direction you were facing when you pressed attack and nothing moved it after that.
+With either on, you can steer a lightsaber swing while it's happening. Hold left or right, or push the stick, and the character turns through the swing. Before 1.4.3 a swing went wherever you were facing when you pressed attack and that was that.
 
 ### Window mode
 
-New in 1.4.3, and its own group in the menu. The game can run in a real window rather than filling
-the display.
+New in 1.4.3, with its own group in the menu. The game can run in a proper window instead of taking
+over the display.
 
 | Row | What it does |
 |---|---|
@@ -265,36 +262,35 @@ the display.
 Two things catch people out.
 
 **Leave "Stretch the picture to the window" on.** The menu sets it for you. Without it the game
-builds an exclusive fullscreen device, so asking for a smaller picture sets your real display
-resolution smaller instead of giving you a window.
+creates an exclusive fullscreen device, so asking for a smaller picture changes your actual display
+resolution instead of giving you a window.
 
-**Your monitor's own resolution will not fit inside a framed window.** A caption and a border need
-room, so on a 3840x2160 screen a bordered window tops out a little under that. Pick the next size
-down, or use one of the borderless modes.
+**Your monitor's full resolution won't fit in a framed window.** The title bar and border need room,
+so on a 3840x2160 screen a bordered window maxes out a bit under that. Pick the next size down or use
+a borderless mode.
 
-On Linux this needs a desktop for the window to sit on. It works in a Steam Deck's desktop mode,
-confirmed there, and not in Gaming Mode, which is a fullscreen compositor with no desktop. Leave
-window mode at fullscreen in Gaming Mode.
+On Linux this needs a desktop. It works in the Steam Deck's desktop mode (confirmed) but not in
+Gaming Mode, which has no desktop for a window to sit on. Leave it at fullscreen in Gaming Mode.
 
 ### OpenPhantom Cheats
 
 Nine of them: unlimited ammunition, unlimited health, invincible NPCs, one-shot NPCs, giant player, tiny player, no clip, jump boost with a multiplier you can type, and a free camera.
 
-The free camera needs a teleport key bound first, and the row directly above it is where you bind it. No clip and the free camera cannot both be on, since both move the player.
+The free camera needs a teleport key bound first; the row above it is where you set that. No clip and free camera can't both be on since they both move the player.
 
-### Everything you change is saved for you
+### Your changes are saved
 
-Every row writes to `engine_fixes.ini`, beside `WMAIN.EXE`, so your settings survive restarting the game.
+Every row writes to `engine_fixes.ini` next to `WMAIN.EXE`, so settings stick between sessions.
 
-You can edit that file by hand instead if you prefer. It has one section per component and a comment above every key explaining what it does. The file is optional: every setting has the same default in the code, so a missing key simply means the default.
+You can edit that file by hand if you prefer. One section per component, a comment above every key. The file is optional; a missing key just means the default.
 
-A row that is greyed out and cannot be clicked is one whose engine site did not resolve on your executable. That is deliberate rather than a fault: a row that ticked and did nothing would be worse than one that says plainly it is not available.
+A greyed out row is one where the patch couldn't find its hook in your executable. It's greyed on purpose: better a row that says it's unavailable than one that ticks and does nothing.
 
 ## Installation Notes
 
 Once you have the installer, nothing needs an internet connection.
 
-Everything it puts on your machine is carried inside it, during installation and afterwards.
+Everything it installs is inside the installer itself.
 
 Your original game files remain yours. OpenPhantom does not redistribute the original game data.
 
@@ -313,7 +309,7 @@ When reporting an issue, include as much useful information as possible, such as
 * Any error messages
 * Relevant log files
 
-`engine_fixes.log`, beside `WMAIN.EXE`, is the most useful single file to attach. It records every patch that was applied or refused, and on Linux it also records the settings the patches chose for themselves. Its first line names the version you are running.
+`engine_fixes.log`, next to `WMAIN.EXE`, is the most useful file to attach. It lists every patch that was applied or refused, and its first line says which version you're running.
 
 For general help, discussion, and community support, join the OpenPhantom Discord:
 
