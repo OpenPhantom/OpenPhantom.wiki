@@ -6,6 +6,8 @@
 
 [Installation Guide](Installation-Guide)
 
+[Multiplayer Guide](Multiplayer-Guide)
+
 [Known Issues](Known-Issues)
 
 [Issues](Issues)
