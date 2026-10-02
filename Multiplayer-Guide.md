@@ -17,16 +17,16 @@ player hosts, and the others join the host's game with heroes of their own.
 
 Start the game and wait for the main menu, then press **M**.
 
-<img width="1920" height="1080" alt="Star Wars  Episode 1 The Phantom Menace Screenshot 2026 10 02 - 12 31 11 28" src="https://github.com/user-attachments/assets/c23feb53-12ff-41a8-843d-1a296895771c" />
+<img width="900" height="506" alt="Star Wars  Episode 1 The Phantom Menace Screenshot 2026 10 02 - 12 31 11 28" src="https://github.com/user-attachments/assets/c23feb53-12ff-41a8-843d-1a296895771c" />
 
 ### Set your player name
 
 Click **PLAYER NAME** and type a name before you host or join, so the others know who you are. It
 can be up to fifteen characters Then hit Apply and go back.
 
-<img width="1252" height="703" alt="image" src="https://github.com/user-attachments/assets/382befe7-b242-4282-b46b-60dbcd643bad" />
+<img width="900" height="505" alt="image" src="https://github.com/user-attachments/assets/382befe7-b242-4282-b46b-60dbcd643bad" />
 
-<img width="1247" height="702" alt="image" src="https://github.com/user-attachments/assets/1c3da669-cdcf-41b9-b96e-2bc25fe1afa1" />
+<img width="900" height="507" alt="image" src="https://github.com/user-attachments/assets/1c3da669-cdcf-41b9-b96e-2bc25fe1afa1" />
 
 
 ### Choose the network
@@ -34,9 +34,9 @@ can be up to fifteen characters Then hit Apply and go back.
 At the top of the page there is a button that says **NETWORK: LAN**. Click it until it says
 **NETWORK: PUBLIC**.
 
-<img width="1920" height="1080" alt="Star Wars  Episode 1 The Phantom Menace Screenshot 2026 10 02 - 12 31 17 87" src="https://github.com/user-attachments/assets/6cfd0219-cb49-485d-9e08-fa9ce2408e84" />
+<img width="900" height="506" alt="Star Wars  Episode 1 The Phantom Menace Screenshot 2026 10 02 - 12 31 17 87" src="https://github.com/user-attachments/assets/6cfd0219-cb49-485d-9e08-fa9ce2408e84" />
 
-<img width="1920" height="1080" alt="Star Wars  Episode 1 The Phantom Menace Screenshot 2026 10 02 - 12 31 22 29" src="https://github.com/user-attachments/assets/4541fd90-0096-444b-8891-b2c01e78e81b" />
+<img width="900" height="506" alt="Star Wars  Episode 1 The Phantom Menace Screenshot 2026 10 02 - 12 31 22 29" src="https://github.com/user-attachments/assets/4541fd90-0096-444b-8891-b2c01e78e81b" />
 
 * **NETWORK: PUBLIC** is for playing over the internet. Use it to host or to join an online game.
 * **NETWORK: LAN** is only for players on the same home network.
