@@ -1,28 +1,17 @@
-J0nny is currently working on something HUGE... 
+Behind the Scenes we are currently working on a full Editor which can not only support the vanilla game but also the new Engine we will start soon! 
 
+<img width="3838" height="2091" alt="image" src="https://github.com/user-attachments/assets/bdeec0df-53b6-4357-8bb5-61c70b701090" />
 
-https://github.com/user-attachments/assets/dd328870-1ea0-48e4-a75b-83999364ca1b
+<img width="3838" height="2088" alt="image" src="https://github.com/user-attachments/assets/258b1b1e-6b5e-44fe-a4c7-65d93e1af01d" />
 
-**LATER RELEASE: MULTIPLAYER**
-Multiplayer is planned for the release after the upcoming one.
+<img width="3838" height="2086" alt="image" src="https://github.com/user-attachments/assets/43d4a4c7-9546-4524-8f19-3a634bea996e" />
 
-J0nny has been working on multiplayer for OpenPhantom for quite a while now, and development is already pretty far along.
+<img width="3838" height="2083" alt="image" src="https://github.com/user-attachments/assets/a8a1dc0b-5216-436c-9943-a7d919a69289" />
 
-**Team Deathmatch**
-The multiplayer release will include a proper Team Deathmatch mode.
+<img width="3835" height="2086" alt="image" src="https://github.com/user-attachments/assets/8f306303-4053-41d8-b1bd-7bc749225508" />
 
-**4 Player Co-op**
-And yes:
+<img width="3838" height="2089" alt="image" src="https://github.com/user-attachments/assets/cc996ce9-3e38-430a-a225-78d5c00abe91" />
 
-You will be able to play through the campaign together with up to 4 players.
+<img width="3496" height="2047" alt="image" src="https://github.com/user-attachments/assets/28fe534d-e64f-4c95-90fc-db86dac44ec5" />
 
-**He is currently mainly:**
-
-fixing smaller multiplayer bugs
-testing synchronization
-improving stability
-testing the campaign in co-op
-
-If everything continues going well, multiplayer should be included in the release after the upcoming one.
-
-So we're probably only talking about a few more weeks before you can try it yourselves.
+It is still Work in progress with plans to release a beta soon so keep an eye out...
