@@ -23,3 +23,19 @@ AntiAliasing = 0
 
 This removes the sliver. It also turns off anti aliasing everywhere else, so 3D edges will look a
 bit more jagged. There's no way to turn it off for the bars alone.
+
+## Scroll Lock and Alt+Enter do nothing in 2.0.0
+
+In a window, Scroll Lock should free the mouse so you can reach the title bar, and Alt+Enter should
+swap between a window and the whole screen. In 2.0.0 neither key responds. The settings file writes
+the two keys as hex numbers, and 2.0.0 reads those as 0, which means no key.
+
+Open `engine_fixes.ini`, find these two lines under `[enhanced_resolution]` and write them as
+ordinary numbers:
+
+```
+PointerReleaseKey=145
+FullscreenToggleKey=13
+```
+
+145 is Scroll Lock and 13 is Enter. Both keys work from the next start.

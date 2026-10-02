@@ -23,7 +23,7 @@ OpenPhantom does **not** include the original game data.
 
 ## Linux and the Steam Deck
 
-OpenPhantom runs under Wine and Proton, including on the Steam Deck. The installer runs there too and converts the movies the same way it does on Windows, so the steps below apply to both.
+OpenPhantom runs under Wine and Proton, including on the Steam Deck, and so does the multiplayer. The installer runs there too and converts the movies the same way it does on Windows, so the steps below apply to both.
 
 This is what we tested on: a Steam Deck and a Linux Mint laptop both under lutris. Other setups will probably work too. These are the bits that matter.
 
@@ -114,7 +114,11 @@ On the release page, download:
 
 Mount your game disc or ISO, then run the OpenPhantom installer.
 
+The installer is signed. Windows may still show a SmartScreen warning for a while after a new release, because that warning goes by how often a file has been downloaded. Click **More info**, then **Run anyway**.
+
 The installer can search your drives for the game automatically, or you can select your mounted disc or ISO manually.
+
+Setup speaks English and German, picked from your Windows display language.
 
 ### Existing Installations
 
@@ -126,40 +130,52 @@ For the cleanest installation, choose:
 
 The installer preserves your saved games and settings before removing the old installation and restores them after the new installation is created.
 
-You end up with only the files the current release needs.
+You end up with only the files the current release needs. That matters for the multiplayer: an old DLL left in the `mods` folder keeps you out of multiplayer sessions.
+
+Let the installer lay down the new `engine_fixes.ini`. Only the new file switches the multiplayer on. Your previous `engine_fixes.ini` and `dxwrapper.ini` are kept beside the new ones with a `.previous` name, so you can copy anything you had changed back across by hand.
 
 ### Select Components
 
 On the **Select Components** page, choose which OpenPhantom components you want to install.
 
-Three options:
+Four options:
 
-* **Base Game Only** installs the original game with no OpenPhantom patches at all.
-* **Recommended Fixes** installs the game with the fixes suited to most players.
-* **Everything** installs every fix, enhancement and optional extra.
+* **Full installation, everything** installs every fix, enhancement and optional extra, the multiplayer included.
+* **The patched game, without the extras** installs the fixes and leaves out the extras, the multiplayer among them.
+* **The original game only, without patches** installs the original game with no OpenPhantom patches at all.
+* **Choose what to install** lets you pick components one at a time.
 
-**Everything** is the default and the right choice for most people.
-
-You can also expand the list and pick components individually.
+**Full installation, everything** is the default and the right choice for most people. It's the setup each release is tested as.
 
 Some fixes are required for the game to work correctly and cannot be disabled.
 
-### FMV Movies
+### Cutscene quality and shape
 
-Choose the resolution you want the FMV movies to use.
+Choose the size the cutscenes are converted to. **Keep the original size** is recommended: the films never had more detail than that, and enlarging them only makes bigger files.
 
-You can also choose whether movies should:
+Then choose their shape:
 
-* Preserve their aspect ratio with black bars
-* Fill the entire screen
+* **Keep the original shape, with black bars at the sides** (recommended)
+* **Fill the whole screen**, which stretches them a little wider
 
-The installer converts the movies using the tools included with OpenPhantom. No additional downloads are required.
+The installer converts the movies using the tools included with OpenPhantom. No additional downloads are required. You can change the shape later in `engine_fixes.ini`.
+
+### Frame rate
+
+Choose how many frames per second the game draws:
+
+* **Automatic: my screen's rate, lower in a heavy scene** (recommended). The cap follows your screen and steps down to a half or a third of it when a scene can't hold the full rate.
+* **My screen's rate exactly**
+* **No limit**
+* **Own limit**, a number you type
+
+The automatic choice gives the smoothest picture, because frames line up with your screen's refresh. You can change this later in the dev menu, under **Frame rate**.
 
 ### Starting resolution
 
-Choose the size you want the game to start at.
+Choose the size you want the game to start at. **Fit this screen** is recommended and uses your screen's own resolution.
 
-This only writes one setting. The menus scale to whatever resolution you play at, so you can change it later from the game's own options screen or the OpenPhantom menu and the menus will follow.
+This only writes one setting. The menus scale to whatever resolution you play at, so you can change it later from the game's own options screen and the menus will follow.
 
 Ultrawide resolutions are supported.
 
@@ -173,15 +189,15 @@ Launch the game using the desktop shortcut or `WMAIN.EXE` in the game's installa
 
 **The installer has already set up the things most people change first:** resolution, a frame rate cap and a controller layout. The game is playable straight away. The rest of this page is for when you want to tweak something.
 
+**To play with friends**, press **M** on the main menu. The [Multiplayer Guide](Multiplayer-Guide) explains hosting and joining.
+
 ## Step 3: Settings, and where they live
 
 Settings live in two places.
 
 **The game's own menus are unchanged.** Resolution, sound, subtitles, difficulty and control bindings are where they always were.
 
-**Everything OpenPhantom adds is in the OpenPhantom menu**, an overlay you open while the game runs.
-
-Earlier versions added four extra widgets to the game's own screens. Those are off by default now, so the screens look like they did in 1999. Every one of those settings has a row in the OpenPhantom menu instead, and there's a switch to put them back on the game's screens if you prefer.
+**Everything OpenPhantom adds is in the dev menu**, an overlay you open while the game runs.
 
 ### Setting your resolution
 
@@ -202,50 +218,68 @@ The list shows every display mode your graphics card supports. Pick one and clic
 
 The menus resize to match. There's nothing to regenerate and no need to reinstall after changing resolution.
 
-### Opening the OpenPhantom menu
+### Opening the dev menu
 
-Press **F6**, or the key directly below Escape.
+Press **F6**, or the key directly below Escape. On a controller, press **View**.
 
-That's the backtick on a UK or US keyboard and the caret on a German one. Some layouts don't have it at all, so F6 works as well.
+The key below Escape is the backtick on a UK or US keyboard and the caret on a German one. Some layouts don't have it at all, so F6 works as well.
 
 **On a Steam Deck, F6 through the virtual keyboard is the easy way in.**
 
-You can bind it to anything you like from the **Key that opens this menu** row at the bottom of OpenPhantom Utilities.
+You can bind it to anything you like from the **Key that opens this menu** row under the **Menus** heading.
 
-The menu has two tabs. **OpenPhantom** holds the settings and cheats this project adds. **Original cheats** holds the game's own 1999 codes, eleven toggles and sixteen one-shot effects, which you no longer have to type in.
+The menu has two tabs. **Original** holds the game's own 1999 cheat codes, eleven toggles and sixteen one-shot effects, which you no longer have to type in. **OpenPhantom** holds everything this project adds, under twelve headings:
 
-### OpenPhantom Utilities
+| Heading | What's under it |
+|---|---|
+| **Cheats** | The ten OpenPhantom cheats |
+| **Free camera** | The free camera, its teleport key and how to fly it |
+| **Entity spawner** | Place any character in the game with the mouse, and choose whether it stands, follows, attacks you or fights for you |
+| **Appearance** | Who your character looks like |
+| **Level selection** | Skip to the next level, and the level a new game starts at |
+| **Engine** | Draw distance, fog, field of view and subtitle size |
+| **Controls** | Free look, strafe and the rest of the control scheme, and the mouse speed |
+| **Multiplayer** | The key that opens the chat |
+| **Window** | Playing in a window |
+| **Frame rate** | The frame cap |
+| **Menus** | The size of the dev menu, the key that opens it, and whether these settings also appear on the game's own screens |
+| **Dismemberment** | Lightsaber dismemberment |
 
-The settings group. Rows with a range next to the name are sliders; the track is on the line underneath and the picture updates as you drag.
+A search box at the top finds a row by name.
+
+### Engine
+
+Rows with a range next to the name are sliders; the track is on the line underneath and the picture updates as you drag.
 
 | Row | What it does |
 |---|---|
 | **Draw distance** | How far the world is drawn, 1.0 to 2.5 |
 | **Draw distance follows the frame rate** | Backs the distance off in a heavy scene and gives it back when the scene clears. At the default distance it does nothing |
 | **Keep the draw distance** | Pins it at exactly what you set. Careful with this one: it also turns off a guard against memory corruption |
+| **Field of view** | Aspect correct, and it takes effect as you drag |
+| **Subtitle size** | 0.50 to 3.0. Subtitles already scale with your resolution; this adjusts that size |
 | **No fog** | Removes the distance fog entirely |
-| **Lightsaber dismemberment** | Severs the limb the blade actually hit, on the killing blow. Off by default because it changes how the game plays. Takes effect within about a second |
 | **Fog thickness** | Where the fog band ends, 0.25 to 1.0. Lower is nearer and thicker |
 | **Fog follows the draw distance** | Keeps the two in step |
-| **Field of view** | Aspect correct, and it takes effect as you drag |
+
+### Controls
+
+| Row | What it does |
+|---|---|
+| **Enhanced controller mode** | One click switches on the four rows below that a controller player wants: free look, strafe, the follow camera and steering a jump |
 | **Free look** | Mouse look. Off by default since it's a different control scheme |
 | **Strafe** | Walking sideways, independent of where you are looking |
 | **Camera follows you** | The camera follows the direction you face. Turns free look on because it needs it |
-| **Steer a jump in the air** | Optional control of a jump after it has left the ground. Needs free look |
+| **Steer a jump in the air** | Control of a jump after it has left the ground |
 | **Mouse speed** | Mouse sensitivity |
-| **Show extra menu options** | Puts the field of view, free look, strafe and mouse speed back onto the game's own screens. Takes effect the next time you start the game |
-| **Subtitle size** | 0.50 to 3.0. Subtitles already scale with your resolution; this adjusts that size |
-| **Dev menu size** | The size of this menu itself, 0.33 to 4.0 |
-| **Key that opens this menu** | Bind it to whatever you like |
 
 **Free look and Strafe together** give you something close to a modern third person control scheme: the mouse looks around on its own and you can move sideways without turning. Both work on keyboard and controller, and either one works alone.
 
-With either on, you can steer a lightsaber swing while it's happening. Hold left or right, or push the stick, and the character turns through the swing. Before 1.4.3 a swing went wherever you were facing when you pressed attack and that was that.
+With either on, you can steer a lightsaber swing while it's happening. Hold left or right, or push the stick, and the character turns through the swing.
 
-### Window mode
+### Window
 
-New in 1.4.3, with its own group in the menu. The game can run in a proper window instead of taking
-over the display.
+The game can run in a proper window instead of taking over the display.
 
 | Row | What it does |
 |---|---|
@@ -257,13 +291,8 @@ over the display.
 | **Window size** | A list of the modes your display reports, with `auto` at the top. `auto` means the size the game is already rendering, and a fresh install starts there. Choosing a size from the list sets the game's own resolution to match, so the picture is one pixel for one pixel |
 | **Key that frees the mouse** | Scroll Lock by default. Press it to reach the title bar, press it again to give the pointer back |
 | **Alt + this swaps window and screen** | Enter by default |
-| **Stretch the picture to the window** | Turned on for you when you pick a window mode here |
 
-Two things catch people out.
-
-**Leave "Stretch the picture to the window" on.** The menu sets it for you. Without it the game
-creates an exclusive fullscreen device, so asking for a smaller picture changes your actual display
-resolution instead of giving you a window.
+In 2.0.0 the two keys need a small fix before they work. See [Known Issues](Known-Issues).
 
 **Your monitor's full resolution won't fit in a framed window.** The title bar and border need room,
 so on a 3840x2160 screen a bordered window maxes out a bit under that. Pick the next size down or use
@@ -272,29 +301,47 @@ a borderless mode.
 On Linux this needs a desktop. It works in the Steam Deck's desktop mode (confirmed) but not in
 Gaming Mode, which has no desktop for a window to sit on. Leave it at fullscreen in Gaming Mode.
 
-### OpenPhantom Cheats
+### Frame rate
 
-Nine of them: unlimited ammunition, unlimited health, invincible NPCs, one-shot NPCs, giant player, tiny player, no clip, jump boost with a multiplier you can type, and a free camera.
+| Row | What it does |
+|---|---|
+| **Match the screen** | The cap follows your screen's refresh rate. Leave this on for the smoothest picture |
+| **Fraction of the screen's rate** | `auto` steps down to a half or a third when a scene can't hold the full rate; you can also pin one |
+| **Frame rate limit** | A number of your own, used while Match the screen is off. 0 means no limit |
 
-The free camera needs a teleport key bound first; the row above it is where you set that. No clip and free camera can't both be on since they both move the player.
+### Cheats and the other headings
+
+**Cheats** holds ten: unlimited ammunition, unlimited health, invincible NPCs, one-shot NPCs, giant player, tiny player, no clip, super run, jump boost with a multiplier you can type, and the free camera.
+
+The free camera has its own heading with its teleport key, which has to be bound first. No clip and the free camera can't both be on since they both move the player.
+
+**Level selection** can set the level a new game starts at. A saved game always loads into the level it was made in, so a modded level has to be reached this way, from a new game.
+
+**Dismemberment** severs the limb the blade actually hit, on the killing blow. It's off by default because it changes how the game plays, and it takes effect within about a second.
+
+### In a multiplayer session
+
+The host's draw distance, fog and dismemberment setting apply to everyone in the session. On those rows you see the host's value, and your own settings come back when the session ends. Rows a session takes over read `session`.
 
 ### Your changes are saved
 
 Every row writes to `engine_fixes.ini` next to `WMAIN.EXE`, so settings stick between sessions.
 
-You can edit that file by hand if you prefer. One section per component, a comment above every key. The file is optional; a missing key just means the default.
+You can edit that file by hand if you prefer. One section per component, a comment above every key. Keep the file the installer laid down: only the shipped file switches the multiplayer on.
 
 A greyed out row is one where the patch couldn't find its hook in your executable. It's greyed on purpose: better a row that says it's unavailable than one that ticks and does nothing.
 
 ## Installation Notes
 
-Once you have the installer, nothing needs an internet connection.
+The installation needs no internet connection. Everything it installs is inside the installer itself.
 
-Everything it installs is inside the installer itself.
+The game only goes online for the multiplayer.
 
 Your original game files remain yours. OpenPhantom does not redistribute the original game data.
 
 ## Support
+
+If something doesn't work, look at [Troubleshooting](Troubleshooting) first.
 
 If you encounter a problem during installation or gameplay, please report it to the project.
 
@@ -309,7 +356,7 @@ When reporting an issue, include as much useful information as possible, such as
 * Any error messages
 * Relevant log files
 
-`engine_fixes.log`, next to `WMAIN.EXE`, is the most useful file to attach. It lists every patch that was applied or refused, and its first line says which version you're running.
+`engine_fixes.log`, next to `WMAIN.EXE`, is the most useful file to attach. It lists every patch that was applied or refused, and its first line says which version you're running. For a multiplayer problem, attach the log from every PC that took part.
 
 For general help, discussion, and community support, join the OpenPhantom Discord:
 
