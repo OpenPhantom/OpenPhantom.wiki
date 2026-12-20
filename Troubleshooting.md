@@ -70,8 +70,12 @@ installer doesn't bring. Install it from Microsoft and the option comes back.
 
 ## Windows warns about the installer
 
-The installer is signed. SmartScreen can still warn about a new release until enough people have
-downloaded it. Click **More info**, then **Run anyway**.
+The Christmas Beta isn't signed, so Windows may warn about an unknown publisher. Make sure your
+download came from our [releases page](https://github.com/OpenPhantom/OpenPhantom/releases), then
+click **More info** and **Run anyway**.
+
+The installers for 2.0.0 and 2.0.1 are signed. SmartScreen can still warn about those until enough
+people have downloaded them.
 
 ## The installation fails part way through
 

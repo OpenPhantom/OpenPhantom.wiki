@@ -114,7 +114,7 @@ On the release page, download:
 
 Mount your game disc or ISO, then run the OpenPhantom installer.
 
-The installer is signed. Windows may still show a SmartScreen warning for a while after a new release, because that warning goes by how often a file has been downloaded. Click **More info**, then **Run anyway**.
+The Christmas Beta isn't signed, so Windows may warn about an unknown publisher. Click **More info**, then **Run anyway**. The 2.0.1 installer is signed, and Windows can still warn about that one for a while, because the warning goes by how often a file has been downloaded.
 
 The installer can search your drives for the game automatically, or you can select your mounted disc or ISO manually.
 
