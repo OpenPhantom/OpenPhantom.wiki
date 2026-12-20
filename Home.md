@@ -15,10 +15,14 @@ work.
 the installer. It installs the game from your own disc and applies the parts you tick. You need a
 legally obtained copy of the game. OpenPhantom ships no game data of any kind.
 
+The latest release is the **Christmas Beta**: 2.0.1 with snow, Santa hats, snowball grenades, candy
+cane lightsabers and a sleigh to fly. All of it is off until you turn it on. The
+[Installation Guide](Installation-Guide#festive) explains how.
+
 ## Where to go
 
-* [Installation Guide](Installation-Guide) is the whole player document: installing, Linux and the
-  Steam Deck, controllers, and every setting in the dev menu
+* [Installation Guide](Installation-Guide) covers installing, Linux and the Steam Deck, controllers,
+  and the settings in the dev menu
 * [Multiplayer Guide](Multiplayer-Guide) explains hosting and joining a co-op game
 * [Troubleshooting](Troubleshooting) covers the common problems and how to fix them
 * [Known Issues](Known-Issues) covers problems already understood, with a workaround where one exists
@@ -33,7 +37,7 @@ one DLL, and deleting one removes that feature and leaves the rest working.
 ### Multiplayer
 
 Co-op through the campaign for up to four players, on your own network or over the internet through
-the project's relay, which is always on. Press M on the main menu to host or join. No account, no
+the project's relay. Press M on the main menu to host or join. No account, no
 port forwarding and no other programs are needed.
 
 ### Display
@@ -72,14 +76,14 @@ faults that dropped characters through the floor.
 
 ### Conversations
 
-Characters keep animating for the whole of their line, a conversation is not closed or restarted
+Characters keep animating to the end of their line, a conversation is not closed or restarted
 under you, and the camera is handed back when it ends.
 
 ### Extras
 
 A dev menu holding the game's own 1999 cheat codes, this project's own, an entity spawner, level
 selection, and every OpenPhantom setting on a row you can change while playing. Optional lightsaber
-dismemberment, off until you turn it on.
+dismemberment and the Christmas set, both off until you turn them on.
 
 ## How it is configured
 

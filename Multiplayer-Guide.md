@@ -5,9 +5,12 @@ player hosts, and the others join the host's game with heroes of their own.
 
 ## Before you start
 
-* Every player needs the **same OpenPhantom release**, 2.0.0 or later, installed with **Full
-  installation, everything**, which includes the multiplayer.
+* Every player needs the **same OpenPhantom release**, installed with **Full installation,
+  everything**. The multiplayer is part of it.
   [Download the latest release](https://github.com/OpenPhantom/OpenPhantom/releases/latest).
+* The latest release is the Christmas Beta. It can't join a game on the normal 2.0.1, or the other way
+  round, so update together. We haven't tested co-op on the beta yet. If something goes wrong,
+  please [tell us](Issues).
 * Don't add other DLLs to the `mods` folder. A session only accepts this release's own files, and
   the lobby names the file if something doesn't match.
 * If you upgraded, let the installer lay down the new `engine_fixes.ini`. Only the shipped file
@@ -22,7 +25,7 @@ Start the game and wait for the main menu, then press **M**.
 ### Set your player name
 
 Click **PLAYER NAME** and type a name before you host or join, so the others know who you are. It
-can be up to fifteen characters Then hit Apply and go back.
+can be up to fifteen characters. Then click **Apply** and go back.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/382befe7-b242-4282-b46b-60dbcd643bad" />
 
@@ -87,6 +90,9 @@ You can join a game that has already started the same way. The lobby says
 * The pause menu doesn't stop the game for the others, and you can still be hit while it's open.
 * Only the host can talk to other characters. Players standing close enough hear the conversation
   and see the subtitles.
+* Cutscenes play for the host only, and the others keep playing. If another player sets one off, the
+  host is brought to them.
+* When the level moves the host somewhere else, the other players are brought along.
 * If you're killed, you come back next to a player who is still standing.
 * When the host leaves, the game ends for everyone. When the other players leave, the host keeps
   playing.
@@ -99,8 +105,15 @@ distance, the fog and the subtitle size.
 
 During a session everyone plays with the host's draw distance, fog, dismemberment setting and
 difficulty, and those rows show the host's value. Your own settings come back when the session
-ends, and nothing in your settings file is changed. The chat key can be changed under the
-**Multiplayer** heading.
+ends, and nothing in your settings file is changed. The **Multiplayer** heading has
+three rows:
+
+* **Key that opens the chat** changes the chat key.
+* **Repair lock** gives you your controls and camera back if a scene is still holding them.
+* **Teleport to host** puts you next to the host.
+
+Each player turns the **Festive** parts on for themselves. If you have the snow on and a friend
+doesn't, only you see it. The sleigh you can fly is for single player.
 
 ## Playing on a LAN
 

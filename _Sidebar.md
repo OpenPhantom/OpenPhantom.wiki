@@ -1,4 +1,4 @@
-## Open Phantom Wiki
+## OpenPhantom Wiki
 
 [Home](Home)
 
@@ -14,7 +14,7 @@
 
 ## Development
 
-[Currently Working On Spoilers](Currently-Working-On-Spoilers)
+[Currently Working On (Spoilers)](Currently-Working-On-Spoilers)
 
 [Tools and Add-ons](Tools-and-Add-ons)
 

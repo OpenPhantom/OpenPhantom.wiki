@@ -24,11 +24,13 @@ AntiAliasing = 0
 This removes the sliver. It also turns off anti aliasing everywhere else, so 3D edges will look a
 bit more jagged. There's no way to turn it off for the bars alone.
 
-## Scroll Lock and Alt+Enter do nothing in 2.0.0
+## Scroll Lock and Alt+Enter do nothing in 2.0.0 and 2.0.1
+
+This is fixed in the Christmas Beta. On 2.0.0 or 2.0.1 you can fix it by hand.
 
 In a window, Scroll Lock should free the mouse so you can reach the title bar, and Alt+Enter should
-swap between a window and the whole screen. In 2.0.0 neither key responds. The settings file writes
-the two keys as hex numbers, and 2.0.0 reads those as 0, which means no key.
+swap between a window and the whole screen. In those two versions neither key responds. The
+settings file writes the two keys as hex numbers, and the patch reads those as 0, so no key is set.
 
 Open `engine_fixes.ini`, find these two lines under `[enhanced_resolution]` and write them as
 ordinary numbers:
@@ -39,3 +41,16 @@ FullscreenToggleKey=13
 ```
 
 145 is Scroll Lock and 13 is Enter. Both keys work from the next start.
+
+## The Christmas Beta and 2.0.1 can't play co-op together
+
+A session only accepts players with the same release. If the host has the Christmas Beta, everyone
+needs it. Co-op on the beta hasn't been tested yet, so please
+[tell us](Issues) if something goes wrong.
+
+## The Italian disc installs, but the patches don't load
+
+The Italian release has a compressed and copy protected `WMAIN.EXE`. Most patches can't find their
+place in it, and the game still stops with "Wrong disc inserted". OpenPhantom supports the English
+and German releases. The details are in
+[issue 55](https://github.com/OpenPhantom/OpenPhantom/issues/55).

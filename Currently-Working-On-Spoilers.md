@@ -1,6 +1,8 @@
-Behind the Scenes we are currently working on a full Editor which can not only support the vanilla game but also the new Engine we will start soon! 
+# Currently Working On
 
-Keep in mind that the UI is WIP so is likely to change completely and the final result might not look anything like the images seen in development.
+Behind the scenes we're working on a full editor. It will support the original game as well as our new engine.
+
+The UI is still a work in progress, so the finished editor may look completely different from these images.
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/bdeec0df-53b6-4357-8bb5-61c70b701090" />
 
@@ -16,4 +18,4 @@ Keep in mind that the UI is WIP so is likely to change completely and the final 
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/28fe534d-e64f-4c95-90fc-db86dac44ec5" />
 
-It is still Work in progress with plans to release a beta soon so keep an eye out...
+We plan to release a beta, so keep an eye out.

@@ -19,13 +19,15 @@ Your copy can be provided as:
 * An original game disc
 * A mounted disc image / ISO
 
+The English and German releases are supported. The Italian one isn't; see [Known Issues](Known-Issues).
+
 OpenPhantom does **not** include the original game data.
 
 ## Linux and the Steam Deck
 
 OpenPhantom runs under Wine and Proton, including on the Steam Deck, and so does the multiplayer. The installer runs there too and converts the movies the same way it does on Windows, so the steps below apply to both.
 
-This is what we tested on: a Steam Deck and a Linux Mint laptop both under lutris. Other setups will probably work too. These are the bits that matter.
+This is what we tested on: a Steam Deck and a Linux Mint laptop, both with Lutris. Other setups will probably work too.
 
 Sort this out first, then carry on from Step 1. There is no separate Linux installer.
 
@@ -108,9 +110,11 @@ Download the latest OpenPhantom release:
 
 On the release page, download:
 
-`OpenPhantom_Installer_christmas_beta.exe`
+`OpenPhantom_Installer_Christmas_Beta.exe`
 
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/f6d7b9ec-fde7-4c11-9f30-3667514d2d6b" />
+In a normal release the file is called `OpenPhantom_Installer.exe`. You don't need the other files on the page to play.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f6d7b9ec-fde7-4c11-9f30-3667514d2d6b" />
 
 Mount your game disc or ISO, then run the OpenPhantom installer.
 
@@ -146,6 +150,8 @@ Four options:
 * **Choose what to install** lets you pick components one at a time.
 
 **Full installation, everything** is the default and the right choice for most people. It's the setup each release is tested as.
+
+The Christmas set comes with both of the first two options.
 
 Some fixes are required for the game to work correctly and cannot be disabled.
 
@@ -228,24 +234,55 @@ The key below Escape is the backtick on a UK or US keyboard and the caret on a G
 
 You can bind it to anything you like from the **Key that opens this menu** row under the **Menus** heading.
 
-The menu has two tabs. **Original** holds the game's own 1999 cheat codes, eleven toggles and sixteen one-shot effects, which you no longer have to type in. **OpenPhantom** holds everything this project adds, under twelve headings:
+The menu has two tabs. **Original** holds the game's own 1999 cheat codes, eleven toggles and sixteen one-shot effects, which you no longer have to type in. **OpenPhantom** holds everything this project adds, under thirteen headings:
 
 | Heading | What's under it |
 |---|---|
 | **Cheats** | The ten OpenPhantom cheats |
+| **Festive** | The Christmas set, new in the Christmas Beta |
 | **Free camera** | The free camera, its teleport key and how to fly it |
 | **Entity spawner** | Place any character in the game with the mouse, and choose whether it stands, follows, attacks you or fights for you |
 | **Appearance** | Who your character looks like |
 | **Level selection** | Skip to the next level, and the level a new game starts at |
 | **Engine** | Draw distance, fog, field of view and subtitle size |
 | **Controls** | Free look, strafe and the rest of the control scheme, and the mouse speed |
-| **Multiplayer** | The key that opens the chat |
+| **Multiplayer** | The key that opens the chat, and two buttons for when you're stuck in a session |
 | **Window** | Playing in a window |
 | **Frame rate** | The frame cap |
 | **Menus** | The size of the dev menu, the key that opens it, and whether these settings also appear on the game's own screens |
 | **Dismemberment** | Lightsaber dismemberment |
 
 A search box at the top finds a row by name.
+
+### Festive
+
+The Christmas set. All of it is off at first. Press **Turn everything festive ON** at the top, or switch on the parts you like:
+
+| Row | What it does |
+|---|---|
+| **Snow** | Falling snow, and snow on the ground. The sliders under it set the number of flakes, their size, how fast they fall and how white the ground is |
+| **Footprints in the snow** | You leave footprints where there's snow on the ground |
+| **Snow settles** | Each level starts bare and turns white over about 90 seconds. The big button leaves this one alone |
+| **Santa hats** | Hats on characters, droids and animals, with sliders for the size, the fold and the bobble |
+| **Snowball grenades** | Grenades, thermal detonators and Gungan energy balls become snowballs. They hurt as much as before |
+| **Candy cane lightsabers** | Red stripes, or each blade's own colour |
+| **Presents for pickups** | Health, shields and weapons are wrapped up |
+| **Red and green blaster bolts** | The bolts take turns |
+| **Jingle bells** | Bells when you swing your lightsaber or pick something up |
+| **Snowmen** | Snowmen out in the open, in the levels that have snow |
+| **Vehicles as Santa sleighs** | The game's vehicles look like sleighs |
+| **A sleigh to fly** | A sleigh of your own, parked next to you. Single player only |
+
+It doesn't snow on the Trade Federation ship, in the final level or in Otoh Gunga.
+
+Flying the sleigh:
+
+| | Controller | Keyboard |
+|---|---|---|
+| Get in, or land | Y | B |
+| Turn, climb and dive | Left stick | The keys you walk with |
+| Go, and hold for faster | Right trigger | The run key |
+| Slow down, and hold to stop | Left trigger | The jump key |
 
 ### Engine
 
@@ -289,10 +326,11 @@ The game can run in a proper window instead of taking over the display.
 | **In a window you can resize** | The same, with a maximise button and edges you can drag |
 | **Borderless, at the size below** | No frame, at a size you choose |
 | **Window size** | A list of the modes your display reports, with `auto` at the top. `auto` means the size the game is already rendering, and a fresh install starts there. Choosing a size from the list sets the game's own resolution to match, so the picture is one pixel for one pixel |
+| **Stretch the picture to the window** | Fills the window with the picture when the two sizes differ |
 | **Key that frees the mouse** | Scroll Lock by default. Press it to reach the title bar, press it again to give the pointer back |
 | **Alt + this swaps window and screen** | Enter by default |
 
-In 2.0.0 the two keys need a small fix before they work. See [Known Issues](Known-Issues).
+In 2.0.0 and 2.0.1 the two keys need a small fix before they work. The Christmas Beta has it built in. See [Known Issues](Known-Issues).
 
 **Your monitor's full resolution won't fit in a framed window.** The title bar and border need room,
 so on a 3840x2160 screen a bordered window maxes out a bit under that. Pick the next size down or use
@@ -323,13 +361,15 @@ The free camera has its own heading with its teleport key, which has to be bound
 
 The host's draw distance, fog and dismemberment setting apply to everyone in the session. On those rows you see the host's value, and your own settings come back when the session ends. Rows a session takes over read `session`.
 
+The festive parts are up to each player. You only see them if you turn them on yourself.
+
 ### Your changes are saved
 
 Every row writes to `engine_fixes.ini` next to `WMAIN.EXE`, so settings stick between sessions.
 
 You can edit that file by hand if you prefer. One section per component, a comment above every key. Keep the file the installer laid down: only the shipped file switches the multiplayer on.
 
-A greyed out row is one where the patch couldn't find its hook in your executable. It's greyed on purpose: better a row that says it's unavailable than one that ticks and does nothing.
+A greyed out row isn't available. Usually the patch couldn't find its place in your copy of the game.
 
 ## Installation Notes
 

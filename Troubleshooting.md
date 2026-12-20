@@ -25,7 +25,7 @@ If you copied your settings from another PC, this is the first thing to check.
 ## The menus are small or stuck in the middle of the screen
 
 You are probably using an `engine_fixes.ini` from an older version. The shipped values are
-`MenuScale=0`, which is automatic, and `MenuKeepsResolution=1`. Reinstall and keep the new file, or
+`MenuScale=0` (automatic) and `MenuKeepsResolution=1`. Reinstall and keep the new file, or
 set those two by hand. If an old `menu_hd` folder is in the game folder, delete it.
 
 ## Pressing M does nothing, or there is no multiplayer
@@ -42,7 +42,7 @@ For hosting and joining, see the [Multiplayer Guide](Multiplayer-Guide).
 
 The lobby names a file. Either a DLL in your `mods` folder isn't part of this release, or one of your
 files differs from the host's. Remove the extra DLL, or reinstall the latest release. Every player
-needs the same release.
+needs the same release, so the Christmas Beta and the normal 2.0.1 can't play together.
 
 ## My controller does nothing
 
@@ -61,7 +61,14 @@ keep it on.
 
 ## Scroll Lock and Alt+Enter do nothing
 
-In 2.0.0 these two keys need a small fix. See [Known Issues](Known-Issues).
+The Christmas Beta fixes this. In 2.0.0 and 2.0.1 the two keys need a small change in the settings
+file. See [Known Issues](Known-Issues).
+
+## I installed the Christmas Beta and nothing looks different
+
+Everything festive is off at first. In a level, open the dev menu with **F6**, go to the
+**OpenPhantom** tab, open **Festive** and press **Turn everything festive ON**. It doesn't snow in
+levels that are all indoors, or in Otoh Gunga.
 
 ## The 3D sound option is missing
 
