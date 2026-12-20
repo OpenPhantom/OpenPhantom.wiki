@@ -108,9 +108,9 @@ Download the latest OpenPhantom release:
 
 On the release page, download:
 
-`OpenPhantom_Installer.exe`
+`OpenPhantom_Installer_christmas_beta.exe`
 
-<img width="905" alt="image" src="https://github.com/user-attachments/assets/294476e2-8d24-4435-983f-eb7da8dd788d" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/f6d7b9ec-fde7-4c11-9f30-3667514d2d6b" />
 
 Mount your game disc or ISO, then run the OpenPhantom installer.
 
